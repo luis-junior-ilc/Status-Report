@@ -823,6 +823,14 @@
         "impact": "Viabiliza o início da migração para SQL Server (prevista para dezembro/2026) com condições comerciais validadas.",
         "status": "Em Deliberação",
         "deadline": "Esta semana (W49)"
+      },
+      {
+        "id": "dec-1796234364787",
+        "title": "3 Frentes do Marrath — Validação de MVP (Biometria, Fraudes e Oferta de Carga)",
+        "client": "Geral",
+        "impact": "Garante o alinhamento das regras de negócio e evita retrabalho no desenvolvimento das entregas estratégicas da diretoria.",
+        "status": "Aguardando Aval",
+        "deadline": "Esta semana (W49)"
       }
     ],
     "maintenanceSection": {
