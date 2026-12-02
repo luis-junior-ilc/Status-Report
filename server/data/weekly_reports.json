@@ -817,14 +817,6 @@
     ],
     "boardDecisions": [
       {
-        "id": "dec-1796233143681",
-        "title": "3 Frentes do Marrath — Validação de MVP (Biometria, Fraudes e Oferta de Carga)",
-        "client": "Geral",
-        "impact": "Garante o alinhamento das regras de negócio e evita retrabalho no desenvolvimento das entregas estratégicas da diretoria.",
-        "status": "Aguardando Aval",
-        "deadline": "Esta semana (W49)"
-      },
-      {
         "id": "dec-1796233458622",
         "title": "Migração para SQL Server — Negociação Comercial com a CCM",
         "client": "Geral",
