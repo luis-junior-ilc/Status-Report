@@ -340,6 +340,14 @@
     ]
   },
   {
+    "name": "Luis Junior",
+    "isVisible": true,
+    "role": "Especialista de Sistemas",
+    "allocatedProjects": [
+      "Mirassol - Oferta de Carga"
+    ]
+  },
+  {
     "name": "Luis Santos",
     "isVisible": true,
     "role": "Especialista de Sistemas",
