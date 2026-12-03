@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-02T17:43:27.245Z",
+  "lastSync": "2026-12-03T14:43:16.004Z",
   "projects": [
     {
       "id": "a197458f-88c5-4fec-8ce7-a981ee3f6709",
@@ -25,7 +25,7 @@
       "progress": 98,
       "manualRagStatus": "amber",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-02T17:42:51.932Z",
+      "azureLastUpdated": "2026-12-03T14:42:52.309Z",
       "currentIterationName": "Iteration 26",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -7938,7 +7938,7 @@
       "progress": 6,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve como único avanço o repasse, em 27/11, dos contatos da fornecedora Carga Online (Maurício) por Vitor Neves para Luis Carlos, após o aguardo inicial nos dias 25 e 26/11. Desde então, a frente segue pendente com Luis Carlos para retomar a estruturação da documentação com base nesses contatos nos próximos dias.",
-      "azureLastUpdated": "2026-12-02T17:42:52.522Z",
+      "azureLastUpdated": "2026-12-03T14:42:53.039Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8238,7 +8238,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:53.317Z",
+      "azureLastUpdated": "2026-12-03T14:42:53.739Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8631,7 +8631,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:53.791Z",
+      "azureLastUpdated": "2026-12-03T14:42:54.127Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8975,7 +8975,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:57.172Z",
+      "azureLastUpdated": "2026-12-03T14:42:56.430Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9097,7 +9097,7 @@
       "progress": 54,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 4.",
-      "azureLastUpdated": "2026-12-02T17:42:57.856Z",
+      "azureLastUpdated": "2026-12-03T14:42:56.886Z",
       "currentIterationName": "Iteration 4",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9928,7 +9928,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve como principal avanço em 27/11 o envio de múltiplos compromissos de coleta/entrega por container via endpoint por Vitor Neves. Desde então, o item permanece pendente de alinhamento final entre Vitor e Silvio Torres para o repasse do prompt/atualizações de entrada da demanda e a execução dos testes no portal.",
-      "azureLastUpdated": "2026-12-02T17:43:00.021Z",
+      "azureLastUpdated": "2026-12-03T14:42:58.341Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -11425,7 +11425,7 @@
       "progress": 71,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto demandou levantamentos e adequações mesmo em operação assistida: após reunião em 27/11, Luis Carlos mapeou e enviou por e-mail os ajustes necessários no módulo (como código de embarque, itens Ordem 45 sem cadastro, cálculo de múltiplos veículos e novos campos), enquanto Silvio Torres implementou em 01/12 um ajuste adicional para edição de exigência e rollback nas promessas. Depois da reunião de Tiago Figueiredo com o Brandalise ontem (01/12), Luis e Silvio se reúnem hoje (02/12) para estimar o esforço de cada correção/melhoria da lista e devolver a priorização ao Brandalise antes do início da implementação.",
-      "azureLastUpdated": "2026-12-02T17:43:02.331Z",
+      "azureLastUpdated": "2026-12-03T14:42:59.557Z",
       "currentIterationName": "Iteration 01",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -11857,7 +11857,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto segue em operação assistida.",
-      "azureLastUpdated": "2026-12-02T17:43:03.772Z",
+      "azureLastUpdated": "2026-12-03T14:43:00.332Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -12230,13 +12230,13 @@
         "start": "2026-10-06",
         "end": null
       },
-      "progress": 64,
+      "progress": 63,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Mike Andrade liberou a versão Android na loja, implementou o envio do device ID no cadastro do motorista, corrigiu bugs críticos (pop-up duplo no iOS – Task 883, marcação de refeição – Tasks 898 e 8199, e bloqueio de configuração/localização latlong) e aguarda hoje a revisão da Apple para liberar o iOS. Em paralelo, Mike e Silvio Torres investigam melhorias de eficiência em geolocation e rastreamento via celular junto à integração da Cerca Eletrônica no checklist antifraude, Vitor Neves trata a abertura de task do erro \"status 500\" no \"Esqueci minha senha\" via WhatsApp, e Thiago Rodrigues aguarda retorno de teste da Mirassol sobre o bug pós-envio de formulário",
-      "azureLastUpdated": "2026-12-02T17:43:05.416Z",
+      "azureLastUpdated": "2026-12-03T14:43:01.095Z",
       "currentIterationName": null,
       "ragStatus": "red",
-      "varianceDays": 15,
+      "varianceDays": 16,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -12255,7 +12255,7 @@
           "targetDate": "2026-12-02",
           "dateStr": "02/12/2026",
           "ilcHours": 0,
-          "ilcHoursTotal": 18,
+          "ilcHoursTotal": 28,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
@@ -12304,6 +12304,17 @@
               "completedWork": 0,
               "startDate": "2026-12-02",
               "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8257,
+              "title": "[FE] Fotos do evento fora do estado salvo — guardar arquivo, não base64 (fotos grandes derrubam a sessão no Android)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 10,
+              "completedWork": 0,
+              "startDate": null,
+              "targetDate": null
             }
           ]
         },
@@ -13496,7 +13507,7 @@
               "title": "[FE] Reativar o bloqueio de abertura de ponto fora da cerca",
               "type": "Task",
               "state": "QA",
-              "assignedTo": null,
+              "assignedTo": "Mike Andrade",
               "originalEstimate": 6,
               "completedWork": 6,
               "startDate": "2026-11-10",
@@ -13507,7 +13518,7 @@
               "title": "[FE] Validação de entrega da versão 54 e bump de versão",
               "type": "Task",
               "state": "QA",
-              "assignedTo": null,
+              "assignedTo": "Mike Andrade",
               "originalEstimate": 6,
               "completedWork": 6,
               "startDate": "2026-11-11",
@@ -13518,7 +13529,7 @@
               "title": "[FE] Enviar identificador e sinais antifraude do aparelho no cadastro",
               "type": "Task",
               "state": "New",
-              "assignedTo": null,
+              "assignedTo": "Mike Andrade",
               "originalEstimate": 6,
               "completedWork": 0,
               "startDate": null,
@@ -13529,7 +13540,7 @@
               "title": "[FE] Corrigir o comentário de deviceInfo.ts que afirma ser o único importador da device-info",
               "type": "Task",
               "state": "New",
-              "assignedTo": null,
+              "assignedTo": "Mike Andrade",
               "originalEstimate": 1,
               "completedWork": 0,
               "startDate": null,
@@ -13640,13 +13651,13 @@
       "hours": {
         "agreed": 720,
         "agreedHours": 720,
-        "planned": 874,
+        "planned": 884,
         "executed": 1077,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 874,
+        "ilcPlanned": 884,
         "ilcExecuted": 1077,
-        "totalPlanned": 874,
+        "totalPlanned": 884,
         "totalExecuted": 1077,
         "distribution": [
           {
@@ -13669,7 +13680,7 @@
           },
           {
             "phase": "Homologação",
-            "planned": 18,
+            "planned": 28,
             "executed": 0,
             "percentage": 0,
             "completed": false,
@@ -13697,9 +13708,9 @@
         ]
       },
       "azureOriginal": {
-        "ilcPlanned": 494,
+        "ilcPlanned": 504,
         "ilcExecuted": 1077,
-        "progress": 64,
+        "progress": 63,
         "agreedDates": {
           "start": "2025-11-11",
           "end": "2026-12-02"
@@ -13786,7 +13797,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto permaneceu bloqueado aguardando a Mirassol concluir a validação com suprimentos/Denis para o upgrade da licença (API) e liberar as credenciais de produção. Apesar de Vitor Neves ter direcionado o registro formal do bloqueio no Azure em 27/11 e de Tiago Figueiredo ter realizado nova cobrança ao Denis em 30/11, a liberação ainda não ocorreu, mantendo pendentes os ajustes finais de Thiago Rodrigues no Xform e a validação do fluxo completo em produção.",
-      "azureLastUpdated": "2026-12-02T17:43:06.329Z",
+      "azureLastUpdated": "2026-12-03T14:43:01.491Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -14949,10 +14960,10 @@
       "progress": 87,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto avançou na bateria final de testes conduzida por Luis Carlos (Tasks 7265 e 7267) e teve o desacoplamento técnico concluído por Silvio Torres, deixando a solução pronta para produção. Como a apresentação inicialmente cogitada para 30/11 não ocorreu, Tiago Figueiredo alinhou os testes finais com Lucas Alves e o cronograma foi direcionado para a homologação nesta sexta-feira (04/12), com previsão de início dos treinamentos na próxima semana e virada gradual/rápida por se tratar de um serviço crítico.",
-      "azureLastUpdated": "2026-12-02T17:43:17.900Z",
+      "azureLastUpdated": "2026-12-03T14:43:09.463Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "amber",
-      "varianceDays": 1,
+      "varianceDays": 2,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -15860,7 +15871,7 @@
       "progress": 82,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-02T17:43:19.818Z",
+      "azureLastUpdated": "2026-12-03T14:43:10.995Z",
       "currentIterationName": "SPRINT 7a",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -21964,7 +21975,7 @@
       "progress": 91,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-02T17:43:23.947Z",
+      "azureLastUpdated": "2026-12-03T14:43:13.896Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -24226,7 +24237,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:25.203Z",
+      "azureLastUpdated": "2026-12-03T14:43:14.696Z",
       "currentIterationName": null,
       "ragStatus": "green",
       "varianceDays": 0,
@@ -25087,10 +25098,10 @@
       "progress": 87,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 20.",
-      "azureLastUpdated": "2026-12-02T17:43:26.597Z",
+      "azureLastUpdated": "2026-12-03T14:43:15.689Z",
       "currentIterationName": "Iteration 20",
       "ragStatus": "red",
-      "varianceDays": 251,
+      "varianceDays": 252,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -29929,8 +29940,8 @@
       "name": "ILC - Design System Integrator",
       "description": "Projeto de Migração da Aplicação Integrator (JSF/XHTML -> Angular 18+ SPA e Microserviços REST API). Contém Suítes de Testes Automatizados E2E (Playwright), API REST (Jest), Pipelines de CI/CD e Wiki Oficial de QA.",
       "client": "ILC (Interno)",
-      "status": "Congelado",
-      "isVisible": false,
+      "status": "Ativo",
+      "isVisible": true,
       "currentMilestone": "Desenvolvimento",
       "agreedDates": {
         "start": "2026-08-09",
@@ -29944,13 +29955,13 @@
         "start": "2026-08-09",
         "end": null
       },
-      "progress": 54,
+      "progress": 53,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Sprint 5.",
-      "azureLastUpdated": "2026-12-02T17:43:27.245Z",
+      "azureLastUpdated": "2026-12-03T14:43:16.004Z",
       "currentIterationName": "Sprint 6",
-      "ragStatus": "amber",
-      "varianceDays": 0,
+      "ragStatus": "red",
+      "varianceDays": 74,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -30577,7 +30588,7 @@
             },
             {
               "id": 8171,
-              "title": "[DS] INICIANDO A COMPONETIZAÇÃO INTEGRATOR",
+              "title": "[DS] INICIANDO A COMPONETIZAÇÃO INTEGRATOR - ROC - PEDIDOS",
               "type": "Task",
               "state": "Active",
               "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
@@ -30651,7 +30662,7 @@
       "azureOriginal": {
         "ilcPlanned": 224,
         "ilcExecuted": 152,
-        "progress": 54,
+        "progress": 53,
         "agreedDates": {
           "start": "2026-08-09",
           "end": "2026-11-30"
@@ -30670,16 +30681,59 @@
         "DELAYED_ITEMS"
       ],
       "hasManualIlcHours": true,
-      "priority": "P2",
-      "systems": [],
+      "priority": "P3",
+      "systems": [
+        "Portal Integrator",
+        "Smart X"
+      ],
       "team": {
-        "leader": "Luis Carlos Oliveira Santos Junior",
+        "leader": "Luis Junior",
         "members": [
-          "Luis Carlos Oliveira Santos Junior"
+          "Luis Junior",
+          "Thiago Rodrigues",
+          "Silvio Torres"
         ]
       },
       "agreedHours": 128,
-      "category": "new_project"
+      "category": "new_project",
+      "objective": "",
+      "roi": {
+        "stage": "projected",
+        "classification": "auto",
+        "hourlyRate": 150,
+        "investmentCost": 0,
+        "monthlyCostSaving": 0,
+        "monthlyRevenueGain": 0,
+        "qualitativeTags": [],
+        "qualitativeScore": 0,
+        "notes": ""
+      },
+      "monthlyHours": [
+        {
+          "monthKey": "2026-11",
+          "label": "Nov/26",
+          "hours": 8,
+          "percent": 5.3
+        },
+        {
+          "monthKey": "2026-10",
+          "label": "Out/26",
+          "hours": 24,
+          "percent": 15.8
+        },
+        {
+          "monthKey": "2026-09",
+          "label": "Set/26",
+          "hours": 94,
+          "percent": 61.8
+        },
+        {
+          "monthKey": "2026-08",
+          "label": "Ago/26",
+          "hours": 26,
+          "percent": 17.1
+        }
+      ]
     },
     {
       "id": "8bcd36f6-678a-4d3c-a0a6-40a92b5ea91a",
@@ -30706,7 +30760,7 @@
       "progress": 72,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve a instalação do app via APK por Luis Carlos para homologação (Task 7482), a liberação da versão iOS para teste interno em 26/11 e a publicação dos endpoints da Fase 2 de push notification em homologação por Francisco Molaia (Task 7867). No período, Marco solicitou o incremento de uma visão gerencial/analítica no app e apontou que a API ainda retorna dados desatualizados (de agosto); porém, Mike Andrade pausou temporariamente a integração do push e a nova visão gerencial para priorizar demandas urgentes do Smart Tracking, enquanto Silvio Torres assumiu a atualização da API para após a auditoria de viagens.",
-      "azureLastUpdated": "2026-12-02T17:43:22.528Z",
+      "azureLastUpdated": "2026-12-03T14:43:12.806Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -31392,7 +31446,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 8,
+      "varianceDays": 9,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -31469,7 +31523,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "O projeto  não foi citado nas dailys nem nas atas entre 25/11 e 02/12 (2026.12.02 Ata Daily.md), não havendo registro de avanços, tarefas ou pendências no período.",
-      "azureLastUpdated": "2026-12-02T17:42:59.234Z",
+      "azureLastUpdated": "2026-12-03T14:42:57.832Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -32576,7 +32630,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Pendente atualização do projeto no Azure",
-      "azureLastUpdated": "2026-12-02T17:43:07.767Z",
+      "azureLastUpdated": "2026-12-03T14:43:02.400Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -33144,7 +33198,7 @@
       "progress": 6,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto não teve avanços de documentação ou desenvolvimento porque permaneceu congelado por solicitação do cliente/solicitante, conforme registrado nas atas desde 27/11 até 02/12.",
-      "azureLastUpdated": "2026-12-02T17:42:54.589Z",
+      "azureLastUpdated": "2026-12-03T14:42:54.666Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -33291,7 +33345,7 @@
       "progress": 76,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Lucas Maier iniciou o MVP de dashboards em HTML, acompanhou o faturamento (Boge e Smart Tracking), levantou custos/licenças da DRE e conduziu reuniões com a Lattine sobre o Microsoft Fabric — contando com o dimensionamento das views entregue por Francisco Molaia (Task 798/7998) e definindo hoje iniciar simulação de consumo no trial do Fabric F64. No BI da Boge, Francisco entregou a view V3 (seguindo também na Task 7862) e Lucas já testa as regras no Power BI Online hoje (02/12), enquanto Tiago Figueiredo segue pendente da validação operacional do BI / SLA 5",
-      "azureLastUpdated": "2026-12-02T17:42:56.078Z",
+      "azureLastUpdated": "2026-12-03T14:42:55.988Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -33595,7 +33649,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 11,
+      "varianceDays": 12,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -33636,7 +33690,7 @@
       "progress": 64,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Francisco Molaia avançou na configuração de DNS/NGINX das novas URLs ilc.com.br (US 8179, faltando validação em QA), verificou uma view solicitada por Lucas (Task 8212), acompanhou falhas na subida de arquivos do Gestão MD e criou a US 8181 no Zammad para configurar os perfis de chamada com base na planilha de 38 tipos recebida do Tiago Figueiredo. Seguem pendentes o agendamento de reunião com Denis/Marco sobre o SQL CCM e a definição pelo Andrei de quem assumirá a validação em QA do relatório do Fernando",
-      "azureLastUpdated": "2026-12-02T17:43:21.085Z",
+      "azureLastUpdated": "2026-12-03T14:43:11.973Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -33687,8 +33741,8 @@
           "startDate": "2026-12-01",
           "targetDate": "2026-12-31",
           "dateStr": "31/12/2026",
-          "ilcHours": 2,
-          "ilcHoursTotal": 5,
+          "ilcHours": 5,
+          "ilcHoursTotal": 9,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
@@ -33709,10 +33763,10 @@
               "id": 8212,
               "title": "Sustentação | Investigar indisponibilidade da view INTEGRATOR.VW_LIST_NF_PC",
               "type": "Task",
-              "state": "Active",
+              "state": "QA",
               "assignedTo": "Francisco Molaia Santos",
               "originalEstimate": 2,
-              "completedWork": 0,
+              "completedWork": 3,
               "startDate": "2026-12-02",
               "targetDate": "2026-12-02"
             },
@@ -33726,6 +33780,17 @@
               "completedWork": 1,
               "startDate": "2026-12-02",
               "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8258,
+              "title": "Sustentação | Corrigir horário de chegada por fornecedor no relatório INT0054",
+              "type": "Task",
+              "state": "Active",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
             }
           ]
         },
@@ -34249,8 +34314,8 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 86,
-        "ilcExecuted": 77,
+        "ilcPlanned": 90,
+        "ilcExecuted": 80,
         "progress": 64,
         "agreedDates": {
           "start": "2026-10-26",
@@ -34265,14 +34330,14 @@
       "hours": {
         "agreed": 0,
         "agreedHours": 0,
-        "planned": 86,
-        "executed": 77,
+        "planned": 90,
+        "executed": 80,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 86,
-        "ilcExecuted": 77,
-        "totalPlanned": 86,
-        "totalExecuted": 77,
+        "ilcPlanned": 90,
+        "ilcExecuted": 80,
+        "totalPlanned": 90,
+        "totalExecuted": 80,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -34312,9 +34377,9 @@
           },
           {
             "phase": "Operação Assistida",
-            "planned": 5,
-            "executed": 2,
-            "percentage": 40,
+            "planned": 9,
+            "executed": 5,
+            "percentage": 56,
             "completed": false,
             "deliverablesTotal": 1,
             "deliverablesCompleted": 0
@@ -34322,7 +34387,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 19,
+      "varianceDays": 20,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -34333,14 +34398,14 @@
         {
           "monthKey": "2026-12",
           "label": "Dez/26",
-          "hours": 2,
-          "percent": 2.6
+          "hours": 6,
+          "percent": 7.5
         },
         {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 74,
-          "percent": 97.4
+          "percent": 92.5
         }
       ]
     },
@@ -34533,7 +34598,7 @@
           "status": "planned",
           "hasManualEapPhase": true,
           "isDelayed": false,
-          "isTightMargin": false
+          "isTightMargin": true
         },
         {
           "id": "manual-act-1794403415897",
@@ -34793,7 +34858,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:49.052Z",
+      "azureLastUpdated": "2026-12-03T14:42:49.198Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -34928,7 +34993,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:55.285Z",
+      "azureLastUpdated": "2026-12-03T14:42:55.186Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -35063,7 +35128,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:42:58.293Z",
+      "azureLastUpdated": "2026-12-03T14:42:57.213Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -35243,7 +35308,7 @@
       "progress": 71,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:00.841Z",
+      "azureLastUpdated": "2026-12-03T14:42:58.661Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -35754,7 +35819,7 @@
       "progress": 79,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:01.476Z",
+      "azureLastUpdated": "2026-12-03T14:42:59.217Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -36663,7 +36728,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:03.047Z",
+      "azureLastUpdated": "2026-12-03T14:42:59.939Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -37396,7 +37461,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 01.",
-      "azureLastUpdated": "2026-12-02T17:43:04.424Z",
+      "azureLastUpdated": "2026-12-03T14:43:00.635Z",
       "currentIterationName": "SPRINT 01",
       "activities": [],
       "priority": "P2",
@@ -37531,7 +37596,7 @@
       "progress": 72,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 7a..",
-      "azureLastUpdated": "2026-12-02T17:43:07.032Z",
+      "azureLastUpdated": "2026-12-03T14:43:01.998Z",
       "currentIterationName": "SPRINT 7a.",
       "activities": [
         {
@@ -38275,7 +38340,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:08.369Z",
+      "azureLastUpdated": "2026-12-03T14:43:02.802Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -38501,7 +38566,7 @@
       "progress": 66,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto saiu do escopo mínimo com Vitor Neves e estruturação no Azure por Luis Carlos para a construção e validação da leitura com IA centralizada no back-end de Silvio Torres. Após superar dificuldades iniciais de configuração de token no Azure em 01/12, Silvio e Mike Andrade evoluíram o prompt da IA e identificaram perda de legibilidade por compressão excessiva das fotos, passando hoje (02/12) a controlar a qualidade/tamanho das imagens via configuração remota no back-end (evitando republicações do app a cada teste), enquanto Luis atualiza a Wiki do projeto com o histórico e prompt.",
-      "azureLastUpdated": "2026-12-02T17:43:09.127Z",
+      "azureLastUpdated": "2026-12-03T14:43:03.214Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -38568,7 +38633,7 @@
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8129,
@@ -38613,7 +38678,7 @@
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8127,
@@ -38989,7 +39054,7 @@
         ]
       },
       "ragStatus": "amber",
-      "varianceDays": 2,
+      "varianceDays": 3,
       "inconsistencies": [],
       "monthlyHours": [
         {
@@ -39047,7 +39112,7 @@
       "progress": 2,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:10.472Z",
+      "azureLastUpdated": "2026-12-03T14:43:04.082Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -39779,7 +39844,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 718,
+      "varianceDays": 719,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -39825,7 +39890,7 @@
       "progress": 65,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:11.247Z",
+      "azureLastUpdated": "2026-12-03T14:43:04.572Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -40666,7 +40731,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 1379,
+      "varianceDays": 1380,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -40761,7 +40826,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-02T17:43:12.718Z",
+      "azureLastUpdated": "2026-12-03T14:43:06.090Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -49388,7 +49453,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 1371,
+      "varianceDays": 1372,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -49519,7 +49584,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 8 - Ajustes pós entrega.",
-      "azureLastUpdated": "2026-12-02T17:43:13.904Z",
+      "azureLastUpdated": "2026-12-03T14:43:06.874Z",
       "currentIterationName": "Sprint 8 - Ajustes pós entrega",
       "activities": [
         {
@@ -52433,7 +52498,7 @@
       "progress": 29,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 4a..",
-      "azureLastUpdated": "2026-12-02T17:43:14.413Z",
+      "azureLastUpdated": "2026-12-03T14:43:07.239Z",
       "currentIterationName": "Sprint 4a.",
       "activities": [
         {
@@ -52729,7 +52794,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:14.834Z",
+      "azureLastUpdated": "2026-12-03T14:43:07.497Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -52978,7 +53043,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:15.482Z",
+      "azureLastUpdated": "2026-12-03T14:43:07.862Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -53998,7 +54063,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Iteration 1.",
-      "azureLastUpdated": "2026-12-02T17:43:16.070Z",
+      "azureLastUpdated": "2026-12-03T14:43:08.279Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -55451,7 +55516,7 @@
       "progress": 52,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve o escopo estruturado no Azure por Luis Carlos, a base do back-end preparada por Silvio Torres e o fluxo offline de demonstração desenvolvido por Mike Andrade no React Native (Tasks 8159, 8175 e 8176), enquanto Vitor Neves incluiu requisitos no Wiki (checagem de cadastro prévio e exibição no portal). Contudo, a integração real permaneceu bloqueada pela não liberação da API/SDK (com conta ainda vinculada ao parceiro anterior e sem retorno do fornecedor oficial), levando Vitor e Tiago Figueiredo a realizarem nova cobrança e reunião hoje (02/12) com um fornecedor alternativo, além da definição de opções de fluxo híbrido (offline/online) solicitada pelo Marco e alinhamento de LGPD/Wiki.",
-      "azureLastUpdated": "2026-12-02T17:43:16.662Z",
+      "azureLastUpdated": "2026-12-03T14:43:08.701Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -55473,7 +55538,7 @@
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8019,
@@ -55675,7 +55740,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8030,
@@ -55984,7 +56049,7 @@
         ]
       },
       "ragStatus": "amber",
-      "varianceDays": 1,
+      "varianceDays": 2,
       "inconsistencies": [],
       "monthlyHours": [
         {
@@ -56047,7 +56112,7 @@
       "progress": 96,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:18.465Z",
+      "azureLastUpdated": "2026-12-03T14:43:09.887Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -57047,7 +57112,7 @@
       "progress": 80,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-02T17:43:20.424Z",
+      "azureLastUpdated": "2026-12-03T14:43:11.471Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -57884,7 +57949,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-02T17:43:21.756Z",
+      "azureLastUpdated": "2026-12-03T14:43:12.448Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -60158,7 +60223,7 @@
       "progress": 23,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 5.",
-      "azureLastUpdated": "2026-12-02T17:43:24.487Z",
+      "azureLastUpdated": "2026-12-03T14:43:14.272Z",
       "currentIterationName": "Sprint 5",
       "activities": [
         {
@@ -60619,7 +60684,7 @@
       "progress": 61,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto avançou na sincronização V1→V2, na preparação da virada de endpoint e na estruturação da documentação e casos de teste no Azure por Silvio Torres e Luis Carlos, enquanto Vitor Neves passou a enviar múltiplos compromissos de coleta/entrega por container via endpoint. Nos últimos dias (01 e 02/12), Silvio concentrou-se na subida do novo modelo de card único com vários itens e dos indicadores de proximidade de vencimento para produção, registrando hoje (02/12) os casos de teste pós-migração com previsão de conclusão da subida ainda esta semana.",
-      "azureLastUpdated": "2026-12-02T17:43:17.289Z",
+      "azureLastUpdated": "2026-12-03T14:43:09.097Z",
       "currentIterationName": "Iteration 5",
       "activities": [
         {
@@ -61444,10 +61509,10 @@
         "start": "2026-08-01",
         "end": null
       },
-      "progress": 68,
+      "progress": 69,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto saiu da fase de escopo mínimo com Vitor Neves e estruturação no Azure por Luis Carlos para construção avançada no back-end (Silvio Torres) e no aplicativo (Mike Andrade). Nos testes de 01/12, Vitor identificou que ofertas recentes não estavam aparecendo e solicitou a exibição do nome da transportadora nos cards; até hoje (02/12), Silvio atualizou as histórias e avançou nas regras de vínculo/tipo de veículo e perfis permitidos (frota, contratado, autônomo), enquanto Mike realiza os últimos refinamentos no app, Vitor prepara a validação do fluxo completo e Thiago Rodrigues aguarda a liberação para refinar o front-end web.",
-      "azureLastUpdated": "2026-12-02T17:43:23.076Z",
+      "azureLastUpdated": "2026-12-03T14:43:13.299Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -61676,8 +61741,8 @@
           "startDate": "2026-11-25",
           "targetDate": "2026-11-30",
           "dateStr": "30/11/2026",
-          "ilcHours": 51,
-          "ilcHoursTotal": 73,
+          "ilcHours": 56,
+          "ilcHoursTotal": 78,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
@@ -61858,6 +61923,39 @@
               "completedWork": 0,
               "startDate": "2026-11-23",
               "targetDate": "2026-12-04"
+            },
+            {
+              "id": 8254,
+              "title": "[BE] Push vencedor: mensagem exclusiva com código e transportador da oferta",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8255,
+              "title": "[BE/QA] Validar push vencedor no iOS restrito e monitorar OF-12237",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8256,
+              "title": "[AR/QA] Atualizar contratos, DoD e evidências do push vencedor no Azure",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
             }
           ]
         },
@@ -61947,7 +62045,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8086,
@@ -62017,9 +62115,9 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 158,
-        "ilcExecuted": 113,
-        "progress": 68,
+        "ilcPlanned": 163,
+        "ilcExecuted": 118,
+        "progress": 69,
         "agreedDates": {
           "start": "2026-11-23",
           "end": "2026-12-04"
@@ -62033,14 +62131,14 @@
       "hours": {
         "agreed": 67,
         "agreedHours": 67,
-        "planned": 158,
-        "executed": 113,
+        "planned": 163,
+        "executed": 118,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 158,
-        "ilcExecuted": 113,
-        "totalPlanned": 158,
-        "totalExecuted": 113,
+        "ilcPlanned": 163,
+        "ilcExecuted": 118,
+        "totalPlanned": 163,
+        "totalExecuted": 118,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -62053,8 +62151,8 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 118,
-            "executed": 95,
+            "planned": 123,
+            "executed": 100,
             "percentage": 81,
             "completed": false,
             "deliverablesTotal": 3,
@@ -62090,7 +62188,7 @@
         ]
       },
       "ragStatus": "amber",
-      "varianceDays": 2,
+      "varianceDays": 3,
       "inconsistencies": [],
       "hasManualIlcHours": true,
       "hasManualProgress": false,
@@ -62098,14 +62196,14 @@
         {
           "monthKey": "2026-12",
           "label": "Dez/26",
-          "hours": 62,
-          "percent": 54.9
+          "hours": 67,
+          "percent": 56.8
         },
         {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 51,
-          "percent": 45.1
+          "percent": 43.2
         }
       ],
       "objective": "O projeto tem como objetivo digitalizar e integrar o fluxo de captação de veículos entre a operação Transporte (Mirassol), a área de captação Star Truck e o aplicativo Smart Tracking (ILC). Na frente de Faturamento/Receita, busca aumentar a velocidade de fechamento das demandas spot (~70%+ da operação), evitando perda de cargas e preservando margem comercial (~R$ 1.600/mês estimados). Na frente de Redução de Custos, automatiza a divulgação e o retorno de interessados sem custo de novas licenças, reduzindo horas operacionais em contatos manuais e a dependência de bolsas de frete externas (~R$ 2.400/mês de economia estimada, com Payback em ~3 meses). Na frente Qualitativa, entrega maior agilidade (SLA) via Push Notification, melhor experiência para motoristas e operadores em tela dedicada, e rastreabilidade completa (governança) desde a solicitação de captação até a definição do vencedor.",
