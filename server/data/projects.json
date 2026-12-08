@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-03T14:43:16.004Z",
+  "lastSync": "2026-12-08T21:26:42.982Z",
   "projects": [
     {
       "id": "a197458f-88c5-4fec-8ce7-a981ee3f6709",
@@ -25,7 +25,7 @@
       "progress": 98,
       "manualRagStatus": "amber",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-03T14:42:52.309Z",
+      "azureLastUpdated": "2026-12-08T21:26:22.086Z",
       "currentIterationName": "Iteration 26",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -7938,7 +7938,7 @@
       "progress": 6,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve como único avanço o repasse, em 27/11, dos contatos da fornecedora Carga Online (Maurício) por Vitor Neves para Luis Carlos, após o aguardo inicial nos dias 25 e 26/11. Desde então, a frente segue pendente com Luis Carlos para retomar a estruturação da documentação com base nesses contatos nos próximos dias.",
-      "azureLastUpdated": "2026-12-03T14:42:53.039Z",
+      "azureLastUpdated": "2026-12-08T21:26:22.289Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8238,7 +8238,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:53.739Z",
+      "azureLastUpdated": "2026-12-08T21:26:22.574Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8631,7 +8631,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:54.127Z",
+      "azureLastUpdated": "2026-12-08T21:26:23.031Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8975,7 +8975,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:56.430Z",
+      "azureLastUpdated": "2026-12-08T21:26:24.536Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9097,7 +9097,7 @@
       "progress": 54,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 4.",
-      "azureLastUpdated": "2026-12-03T14:42:56.886Z",
+      "azureLastUpdated": "2026-12-08T21:26:24.879Z",
       "currentIterationName": "Iteration 4",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9928,7 +9928,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve como principal avanço em 27/11 o envio de múltiplos compromissos de coleta/entrega por container via endpoint por Vitor Neves. Desde então, o item permanece pendente de alinhamento final entre Vitor e Silvio Torres para o repasse do prompt/atualizações de entrada da demanda e a execução dos testes no portal.",
-      "azureLastUpdated": "2026-12-03T14:42:58.341Z",
+      "azureLastUpdated": "2026-12-08T21:26:26.039Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -11412,20 +11412,20 @@
       "currentMilestone": "Planejamento",
       "agreedDates": {
         "start": "2026-09-01",
-        "end": "2027-01-02"
+        "end": "2027-01-05"
       },
       "plannedDates": {
         "start": "2026-09-01",
-        "end": "2027-01-02"
+        "end": "2027-01-05"
       },
       "executedDates": {
         "start": "2026-08-10",
         "end": null
       },
-      "progress": 71,
+      "progress": 43,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto demandou levantamentos e adequações mesmo em operação assistida: após reunião em 27/11, Luis Carlos mapeou e enviou por e-mail os ajustes necessários no módulo (como código de embarque, itens Ordem 45 sem cadastro, cálculo de múltiplos veículos e novos campos), enquanto Silvio Torres implementou em 01/12 um ajuste adicional para edição de exigência e rollback nas promessas. Depois da reunião de Tiago Figueiredo com o Brandalise ontem (01/12), Luis e Silvio se reúnem hoje (02/12) para estimar o esforço de cada correção/melhoria da lista e devolver a priorização ao Brandalise antes do início da implementação.",
-      "azureLastUpdated": "2026-12-03T14:42:59.557Z",
+      "azureLastUpdated": "2026-12-08T21:26:27.075Z",
       "currentIterationName": "Iteration 01",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -11433,26 +11433,550 @@
       "hasManualPlannedDates": true,
       "activities": [
         {
-          "id": "8185",
-          "azureId": 8185,
-          "title": "Melhorias e correções",
-          "fullTitle": "#8185 Melhorias e correções",
-          "rawTitle": "Melhorias e correções",
+          "id": "8430",
+          "azureId": 8430,
+          "title": "4.1 - Reprogramação de itens em lote ao salvar (SLA)",
+          "fullTitle": "#8430 4.1 - Reprogramação de itens em lote ao salvar (SLA)",
+          "rawTitle": "4.1 - Reprogramação de itens em lote ao salvar (SLA)",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "JAN / 27",
+          "startDate": "2026-12-17",
+          "targetDate": "2027-01-05",
+          "dateStr": "05/01/2027",
+          "ilcHours": 0,
+          "ilcHoursTotal": 26,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8432,
+              "title": "[AR] Planejamento - Reprogramação em Lote (SLA)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-17",
+              "targetDate": "2026-12-18"
+            },
+            {
+              "id": 8433,
+              "title": "[DEV] Desenvolvimento - Reprogramação em Lote (SLA)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 14,
+              "completedWork": 0,
+              "startDate": "2026-12-28",
+              "targetDate": "2026-12-30"
+            },
+            {
+              "id": 8434,
+              "title": "[QA] Homologação - Reprogramação em Lote (SLA)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 5,
+              "completedWork": 0,
+              "startDate": "2026-12-30",
+              "targetDate": "2026-12-31"
+            },
+            {
+              "id": 8435,
+              "title": "[AR] Treinamento - Reprogramação em Lote (SLA)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2027-01-04",
+              "targetDate": "2027-01-04"
+            },
+            {
+              "id": 8436,
+              "title": "[AR] Operação Assistida - Reprogramação em Lote (SLA)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2027-01-04",
+              "targetDate": "2027-01-05"
+            }
+          ]
+        },
+        {
+          "id": "8421",
+          "azureId": 8421,
+          "title": "3.2 - Regras específicas por item (veículo aberto e limite por veículo)",
+          "fullTitle": "#8421 3.2 - Regras específicas por item (veículo aberto e limite por veículo)",
+          "rawTitle": "3.2 - Regras específicas por item (veículo aberto e limite por veículo)",
           "type": "Feature",
           "state": "New",
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
           "eapPhase": "Planejamento",
           "month": "DEZ / 26",
-          "startDate": "2026-11-30",
-          "targetDate": "2026-12-11",
-          "dateStr": "11/12/2026",
+          "startDate": "2026-12-15",
+          "targetDate": "2026-12-30",
+          "dateStr": "30/12/2026",
           "ilcHours": 0,
-          "ilcHoursTotal": 0,
+          "ilcHoursTotal": 31,
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
           "isTightMargin": false,
-          "linkedTasks": []
+          "linkedTasks": [
+            {
+              "id": 8423,
+              "title": "[AR] Planejamento - Regras por Item (Veículo/Limite)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-15",
+              "targetDate": "2026-12-16"
+            },
+            {
+              "id": 8424,
+              "title": "[DEV] Desenvolvimento - Regras por Item (Veículo/Limite)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 16,
+              "completedWork": 0,
+              "startDate": "2026-12-21",
+              "targetDate": "2026-12-23"
+            },
+            {
+              "id": 8425,
+              "title": "[QA] Homologação - Regras por Item (Veículo/Limite)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 6,
+              "completedWork": 0,
+              "startDate": "2026-12-24",
+              "targetDate": "2026-12-28"
+            },
+            {
+              "id": 8426,
+              "title": "[AR] Treinamento - Regras por Item (Veículo/Limite)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-28",
+              "targetDate": "2026-12-28"
+            },
+            {
+              "id": 8427,
+              "title": "[AR] Operação Assistida - Regras por Item (Veículo/Limite)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-29",
+              "targetDate": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "id": "8412",
+          "azureId": 8412,
+          "title": "3.1 - Preenchimento manual de peso e dimensões em base separada",
+          "fullTitle": "#8412 3.1 - Preenchimento manual de peso e dimensões em base separada",
+          "rawTitle": "3.1 - Preenchimento manual de peso e dimensões em base separada",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-11",
+          "targetDate": "2026-12-24",
+          "dateStr": "24/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 31,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8414,
+              "title": "[AR] Planejamento - Peso/Dimensões Base Separada",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-11",
+              "targetDate": "2026-12-14"
+            },
+            {
+              "id": 8415,
+              "title": "[DEV] Desenvolvimento - Peso/Dimensões Base Separada",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 16,
+              "completedWork": 0,
+              "startDate": "2026-12-16",
+              "targetDate": "2026-12-18"
+            },
+            {
+              "id": 8416,
+              "title": "[QA] Homologação - Peso/Dimensões Base Separada",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 6,
+              "completedWork": 0,
+              "startDate": "2026-12-21",
+              "targetDate": "2026-12-22"
+            },
+            {
+              "id": 8417,
+              "title": "[AR] Treinamento - Peso/Dimensões Base Separada",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-22",
+              "targetDate": "2026-12-22"
+            },
+            {
+              "id": 8418,
+              "title": "[AR] Operação Assistida - Peso/Dimensões Base Separada",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-23",
+              "targetDate": "2026-12-24"
+            }
+          ]
+        },
+        {
+          "id": "8403",
+          "azureId": 8403,
+          "title": "2.2 - Dimensionamento e exibição de múltiplos veículos (> 1 carreta)",
+          "fullTitle": "#8403 2.2 - Dimensionamento e exibição de múltiplos veículos (> 1 carreta)",
+          "rawTitle": "2.2 - Dimensionamento e exibição de múltiplos veículos (> 1 carreta)",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-10",
+          "targetDate": "2026-12-21",
+          "dateStr": "21/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 24,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8405,
+              "title": "[AR] Planejamento - Múltiplos Veículos (> 1 Carreta)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-10",
+              "targetDate": "2026-12-11"
+            },
+            {
+              "id": 8406,
+              "title": "[DEV] Desenvolvimento - Múltiplos Veículos (> 1 Carreta)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 12,
+              "completedWork": 0,
+              "startDate": "2026-12-14",
+              "targetDate": "2026-12-15"
+            },
+            {
+              "id": 8407,
+              "title": "[QA] Homologação - Múltiplos Veículos (> 1 Carreta)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 5,
+              "completedWork": 0,
+              "startDate": "2026-12-16",
+              "targetDate": "2026-12-17"
+            },
+            {
+              "id": 8408,
+              "title": "[AR] Treinamento - Múltiplos Veículos (> 1 Carreta)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-17",
+              "targetDate": "2026-12-17"
+            },
+            {
+              "id": 8409,
+              "title": "[AR] Operação Assistida - Múltiplos Veículos (> 1 Carreta)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-18",
+              "targetDate": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "8394",
+          "azureId": 8394,
+          "title": "2.1 - Adição manual de itens de Ordem 45 (sem vínculo EDI)",
+          "fullTitle": "#8394 2.1 - Adição manual de itens de Ordem 45 (sem vínculo EDI)",
+          "rawTitle": "2.1 - Adição manual de itens de Ordem 45 (sem vínculo EDI)",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-07",
+          "targetDate": "2026-12-16",
+          "dateStr": "16/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 24,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8396,
+              "title": "[AR] Planejamento - Adição manual Ordem 45",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-07",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8397,
+              "title": "[DEV] Desenvolvimento - Adição manual Ordem 45",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 12,
+              "completedWork": 0,
+              "startDate": "2026-12-09",
+              "targetDate": "2026-12-11"
+            },
+            {
+              "id": 8398,
+              "title": "[QA] Homologação - Adição manual Ordem 45",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 5,
+              "completedWork": 0,
+              "startDate": "2026-12-11",
+              "targetDate": "2026-12-14"
+            },
+            {
+              "id": 8399,
+              "title": "[AR] Treinamento - Adição manual Ordem 45",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-15",
+              "targetDate": "2026-12-15"
+            },
+            {
+              "id": 8400,
+              "title": "[AR] Operação Assistida - Adição manual Ordem 45",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-15",
+              "targetDate": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "8385",
+          "azureId": 8385,
+          "title": "1.2 - Campo e parâmetro para Senha de Carregamento",
+          "fullTitle": "#8385 1.2 - Campo e parâmetro para Senha de Carregamento",
+          "rawTitle": "1.2 - Campo e parâmetro para Senha de Carregamento",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-07",
+          "targetDate": "2026-12-14",
+          "dateStr": "14/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 16,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8387,
+              "title": "[AR] Planejamento - Senha de Carregamento",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 2,
+              "completedWork": 0,
+              "startDate": "2026-12-07",
+              "targetDate": "2026-12-07"
+            },
+            {
+              "id": 8388,
+              "title": "[DEV] Desenvolvimento - Senha de Carregamento",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 8,
+              "completedWork": 0,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-09"
+            },
+            {
+              "id": 8389,
+              "title": "[QA] Homologação - Senha de Carregamento",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-09",
+              "targetDate": "2026-12-10"
+            },
+            {
+              "id": 8390,
+              "title": "[AR] Treinamento - Senha de Carregamento",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-10",
+              "targetDate": "2026-12-10"
+            },
+            {
+              "id": 8391,
+              "title": "[AR] Operação Assistida - Senha de Carregamento",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 2,
+              "completedWork": 0,
+              "startDate": "2026-12-11",
+              "targetDate": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "8376",
+          "azureId": 8376,
+          "title": "1.1 - Correção da obrigatoriedade de Perfil de Veículo (PDC)",
+          "fullTitle": "#8376 1.1 - Correção da obrigatoriedade de Perfil de Veículo (PDC)",
+          "rawTitle": "1.1 - Correção da obrigatoriedade de Perfil de Veículo (PDC)",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Planejamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-07",
+          "targetDate": "2026-12-10",
+          "dateStr": "10/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 8,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8378,
+              "title": "[AR] Planejamento - Correção Perfil de Veículo (PDC)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-07",
+              "targetDate": "2026-12-07"
+            },
+            {
+              "id": 8379,
+              "title": "[DEV] Desenvolvimento - Correção Perfil de Veículo (PDC)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 3,
+              "completedWork": 0,
+              "startDate": "2026-12-07",
+              "targetDate": "2026-12-07"
+            },
+            {
+              "id": 8380,
+              "title": "[QA] Homologação - Correção Perfil de Veículo (PDC)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 2,
+              "completedWork": 0,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8381,
+              "title": "[AR] Treinamento - Correção Perfil de Veículo (PDC)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-09",
+              "targetDate": "2026-12-09"
+            },
+            {
+              "id": 8382,
+              "title": "[AR] Operação Assistida - Correção Perfil de Veículo (PDC)",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 1,
+              "completedWork": 0,
+              "startDate": "2026-12-09",
+              "targetDate": "2026-12-10"
+            }
+          ]
         },
         {
           "id": "7203",
@@ -11667,40 +12191,6 @@
               "targetDate": "2026-09-17"
             }
           ]
-        },
-        {
-          "id": "john-deere---adi--o-de-item-na-promessa-operacional",
-          "azureId": null,
-          "title": "Atividades Operacionais & Suporte",
-          "fullTitle": "Atividades Operacionais & Suporte",
-          "rawTitle": "Atividades Operacionais & Suporte",
-          "type": "TaskGroup",
-          "state": "Active",
-          "assignedTo": "Equipe de Sustentação",
-          "eapPhase": "Operação Assistida",
-          "month": "JAN / 27",
-          "startDate": "2026-11-30",
-          "targetDate": "2027-01-02",
-          "dateStr": "02/01/2027",
-          "ilcHours": 0,
-          "ilcHoursTotal": 160,
-          "clientHours": 0,
-          "status": "in_progress",
-          "isDelayed": false,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 8186,
-              "title": "Melhorias e correções",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 160,
-              "completedWork": 0,
-              "startDate": "2026-11-30",
-              "targetDate": "2027-01-02"
-            }
-          ]
         }
       ],
       "hours": {
@@ -11717,11 +12207,11 @@
         "distribution": [
           {
             "phase": "Planejamento",
-            "planned": 27,
+            "planned": 187,
             "executed": 27,
-            "percentage": 100,
+            "percentage": 14,
             "completed": false,
-            "deliverablesTotal": 2,
+            "deliverablesTotal": 8,
             "deliverablesCompleted": 1
           },
           {
@@ -11753,11 +12243,11 @@
           },
           {
             "phase": "Operação Assistida",
-            "planned": 190,
+            "planned": 30,
             "executed": 30,
-            "percentage": 16,
-            "completed": false,
-            "deliverablesTotal": 2,
+            "percentage": 100,
+            "completed": true,
+            "deliverablesTotal": 1,
             "deliverablesCompleted": 1
           }
         ]
@@ -11765,14 +12255,14 @@
       "azureOriginal": {
         "ilcPlanned": 280,
         "ilcExecuted": 120,
-        "progress": 71,
+        "progress": 43,
         "agreedDates": {
           "start": "2026-09-01",
-          "end": "2027-01-02"
+          "end": "2027-01-05"
         },
         "plannedDates": {
           "start": "2026-09-01",
-          "end": "2027-01-02"
+          "end": "2027-01-05"
         }
       },
       "lockedFields": {
@@ -11857,7 +12347,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto segue em operação assistida.",
-      "azureLastUpdated": "2026-12-03T14:43:00.332Z",
+      "azureLastUpdated": "2026-12-08T21:26:28.124Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -12233,10 +12723,10 @@
       "progress": 63,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Mike Andrade liberou a versão Android na loja, implementou o envio do device ID no cadastro do motorista, corrigiu bugs críticos (pop-up duplo no iOS – Task 883, marcação de refeição – Tasks 898 e 8199, e bloqueio de configuração/localização latlong) e aguarda hoje a revisão da Apple para liberar o iOS. Em paralelo, Mike e Silvio Torres investigam melhorias de eficiência em geolocation e rastreamento via celular junto à integração da Cerca Eletrônica no checklist antifraude, Vitor Neves trata a abertura de task do erro \"status 500\" no \"Esqueci minha senha\" via WhatsApp, e Thiago Rodrigues aguarda retorno de teste da Mirassol sobre o bug pós-envio de formulário",
-      "azureLastUpdated": "2026-12-03T14:43:01.095Z",
+      "azureLastUpdated": "2026-12-08T21:26:28.824Z",
       "currentIterationName": null,
       "ragStatus": "red",
-      "varianceDays": 16,
+      "varianceDays": 19,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -12258,8 +12748,8 @@
           "ilcHoursTotal": 28,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8216,
@@ -13499,8 +13989,8 @@
           "ilcHoursTotal": 316,
           "clientHours": 0,
           "status": "in_progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 7556,
@@ -13797,10 +14287,10 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto permaneceu bloqueado aguardando a Mirassol concluir a validação com suprimentos/Denis para o upgrade da licença (API) e liberar as credenciais de produção. Apesar de Vitor Neves ter direcionado o registro formal do bloqueio no Azure em 27/11 e de Tiago Figueiredo ter realizado nova cobrança ao Denis em 30/11, a liberação ainda não ocorreu, mantendo pendentes os ajustes finais de Thiago Rodrigues no Xform e a validação do fluxo completo em produção.",
-      "azureLastUpdated": "2026-12-03T14:43:01.491Z",
+      "azureLastUpdated": "2026-12-08T21:26:29.141Z",
       "currentIterationName": "Iteration 1",
-      "ragStatus": "green",
-      "varianceDays": 0,
+      "ragStatus": "amber",
+      "varianceDays": 3,
       "activities": [
         {
           "id": "7312",
@@ -13910,7 +14400,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 7319,
@@ -14944,7 +15434,7 @@
       "client": "John Deere",
       "status": "Ativo",
       "isVisible": true,
-      "currentMilestone": "Desenvolvimento",
+      "currentMilestone": "Homologação",
       "agreedDates": {
         "start": "2026-08-03",
         "end": "2027-01-16"
@@ -14957,45 +15447,79 @@
         "start": "2026-06-01",
         "end": null
       },
-      "progress": 87,
+      "progress": 83,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto avançou na bateria final de testes conduzida por Luis Carlos (Tasks 7265 e 7267) e teve o desacoplamento técnico concluído por Silvio Torres, deixando a solução pronta para produção. Como a apresentação inicialmente cogitada para 30/11 não ocorreu, Tiago Figueiredo alinhou os testes finais com Lucas Alves e o cronograma foi direcionado para a homologação nesta sexta-feira (04/12), com previsão de início dos treinamentos na próxima semana e virada gradual/rápida por se tratar de um serviço crítico.",
-      "azureLastUpdated": "2026-12-03T14:43:09.463Z",
+      "azureLastUpdated": "2026-12-08T21:26:36.556Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "amber",
-      "varianceDays": 2,
+      "varianceDays": 0,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
         {
-          "id": "7230",
-          "azureId": 7230,
-          "title": "Pedido, histórico e auditoria",
-          "fullTitle": "#7230 Pedido, histórico e auditoria",
-          "rawTitle": "Pedido, histórico e auditoria",
+          "id": "7232",
+          "azureId": 7232,
+          "title": "Homologação JD",
+          "fullTitle": "#7232 Homologação JD",
+          "rawTitle": "Homologação JD",
           "type": "Feature",
-          "state": "Active",
+          "state": "Closed",
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
-          "eapPhase": "Desenvolvimento",
+          "eapPhase": "Homologação",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-04",
+          "targetDate": "2026-12-05",
+          "dateStr": "05/12/2026",
+          "ilcHours": 1,
+          "ilcHoursTotal": 3,
+          "clientHours": 0,
+          "status": "completed",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 7268,
+              "title": "Homologação JD",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 3,
+              "completedWork": 1,
+              "startDate": "2026-12-04",
+              "targetDate": "2026-12-05"
+            }
+          ]
+        },
+        {
+          "id": "7231",
+          "azureId": 7231,
+          "title": "QA Pedido, histórico e auditoria",
+          "fullTitle": "#7231 QA Pedido, histórico e auditoria",
+          "rawTitle": "QA Pedido, histórico e auditoria",
+          "type": "Feature",
+          "state": "Closed",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Homologação",
           "month": "NOV / 26",
           "startDate": "2026-11-22",
           "targetDate": "2026-12-01",
           "dateStr": "01/12/2026",
-          "ilcHours": 0.9,
-          "ilcHoursTotal": 54.9,
+          "ilcHours": 63,
+          "ilcHoursTotal": 64.9,
           "clientHours": 0,
-          "status": "in-progress",
+          "status": "completed",
           "isDelayed": false,
-          "isTightMargin": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 7266,
               "title": "Pedido, histórico e auditoria",
               "type": "Task",
-              "state": "Active",
+              "state": "Closed",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 54,
-              "completedWork": 0,
+              "completedWork": 54,
               "startDate": "2026-11-22",
               "targetDate": "2026-12-01"
             },
@@ -15031,42 +15555,74 @@
               "completedWork": 0.1,
               "startDate": "2026-11-19",
               "targetDate": "2026-11-19"
+            },
+            {
+              "id": 8443,
+              "title": "[DEV] Corrigir sessão, formulários e aprovação do Frete Expresso 2.0",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 1.3,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8444,
+              "title": "[DEV] Proteger integrações e regras do backend Frete Expresso 2.0",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 1.3,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8445,
+              "title": "[DEV] Versionar e aplicar integridade Oracle da auditoria em QA",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 1,
+              "completedWork": 0.5,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 7267,
+              "title": "QA Pedido, histórico e auditoria",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "originalEstimate": 5,
+              "completedWork": 5,
+              "startDate": "2026-11-22",
+              "targetDate": "2026-12-01"
             }
           ]
         },
         {
-          "id": "7231",
-          "azureId": 7231,
-          "title": "QA Pedido, histórico e auditoria",
-          "fullTitle": "#7231 QA Pedido, histórico e auditoria",
-          "rawTitle": "QA Pedido, histórico e auditoria",
+          "id": "7230",
+          "azureId": 7230,
+          "title": "Pedido, histórico e auditoria",
+          "fullTitle": "#7230 Pedido, histórico e auditoria",
+          "rawTitle": "Pedido, histórico e auditoria",
           "type": "Feature",
-          "state": "Active",
+          "state": "Closed",
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
-          "eapPhase": "Homologação",
+          "eapPhase": "Desenvolvimento",
           "month": "NOV / 26",
           "startDate": "2026-11-22",
           "targetDate": "2026-12-01",
           "dateStr": "01/12/2026",
           "ilcHours": 0,
-          "ilcHoursTotal": 5,
+          "ilcHoursTotal": 0,
           "clientHours": 0,
-          "status": "in-progress",
+          "status": "completed",
           "isDelayed": false,
-          "isTightMargin": true,
-          "linkedTasks": [
-            {
-              "id": 7267,
-              "title": "QA Pedido, histórico e auditoria",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 5,
-              "completedWork": 0,
-              "startDate": "2026-11-22",
-              "targetDate": "2026-12-01"
-            }
-          ]
+          "isTightMargin": false,
+          "linkedTasks": []
         },
         {
           "id": "7229",
@@ -15149,8 +15705,8 @@
           "startDate": "2026-11-01",
           "targetDate": "2026-11-15",
           "dateStr": "15/11/2026",
-          "ilcHours": 51,
-          "ilcHoursTotal": 51,
+          "ilcHours": 51.8,
+          "ilcHoursTotal": 53,
           "clientHours": 0,
           "status": "completed",
           "isDelayed": false,
@@ -15177,6 +15733,17 @@
               "completedWork": 4,
               "startDate": "2026-10-27",
               "targetDate": "2026-10-27"
+            },
+            {
+              "id": 8289,
+              "title": "[DEV] Histórico para análise do duplo check",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 0.8,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-04"
             },
             {
               "id": 7261,
@@ -15300,7 +15867,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 7269,
@@ -15312,40 +15879,6 @@
               "completedWork": 0,
               "startDate": "2026-12-07",
               "targetDate": "2026-10-08"
-            }
-          ]
-        },
-        {
-          "id": "7232",
-          "azureId": 7232,
-          "title": "Homologação JD",
-          "fullTitle": "#7232 Homologação JD",
-          "rawTitle": "Homologação JD",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": "Luis Carlos Oliveira Santos Junior",
-          "eapPhase": "Homologação",
-          "month": "DEZ / 26",
-          "startDate": "2026-12-04",
-          "targetDate": "2026-12-05",
-          "dateStr": "05/12/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 3,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 7268,
-              "title": "Homologação JD",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 3,
-              "completedWork": 0,
-              "startDate": "2026-12-04",
-              "targetDate": "2026-12-05"
             }
           ]
         },
@@ -15713,14 +16246,14 @@
       "hours": {
         "agreed": 750,
         "agreedHours": 750,
-        "planned": 761.2,
-        "executed": 655.2,
+        "planned": 768.2,
+        "executed": 719.1,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 761.2,
-        "ilcExecuted": 655.2,
-        "totalPlanned": 761.2,
-        "totalExecuted": 655.2,
+        "ilcPlanned": 768.2,
+        "ilcExecuted": 719.1,
+        "totalPlanned": 768.2,
+        "totalExecuted": 719.1,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -15733,21 +16266,21 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 393.2,
-            "executed": 342.2,
-            "percentage": 87,
-            "completed": false,
+            "planned": 338.3,
+            "executed": 341.3,
+            "percentage": 101,
+            "completed": true,
             "deliverablesTotal": 6,
-            "deliverablesCompleted": 5
+            "deliverablesCompleted": 6
           },
           {
             "phase": "Homologação",
-            "planned": 231,
-            "executed": 222,
-            "percentage": 96,
+            "planned": 292.9,
+            "executed": 286.8,
+            "percentage": 98,
             "completed": false,
             "deliverablesTotal": 9,
-            "deliverablesCompleted": 6
+            "deliverablesCompleted": 8
           },
           {
             "phase": "Treinamento",
@@ -15770,9 +16303,9 @@
         ]
       },
       "azureOriginal": {
-        "ilcPlanned": 761.2,
-        "ilcExecuted": 655.2,
-        "progress": 87,
+        "ilcPlanned": 768.2,
+        "ilcExecuted": 719.1,
+        "progress": 83,
         "agreedDates": {
           "start": "2026-08-03",
           "end": "2027-01-16"
@@ -15806,28 +16339,34 @@
       "category": "new_project",
       "monthlyHours": [
         {
+          "monthKey": "2026-12",
+          "label": "Dez/26",
+          "hours": 63.9,
+          "percent": 8.9
+        },
+        {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 144.2,
-          "percent": 22
+          "percent": 20.1
         },
         {
           "monthKey": "2026-10",
           "label": "Out/26",
           "hours": 420,
-          "percent": 64.1
+          "percent": 58.4
         },
         {
           "monthKey": "2026-09",
           "label": "Set/26",
           "hours": 1,
-          "percent": 0.2
+          "percent": 0.1
         },
         {
           "monthKey": "2026-08",
           "label": "Ago/26",
           "hours": 90,
-          "percent": 13.7
+          "percent": 12.5
         }
       ],
       "objective": "Tem como objetivo automatizar a solicitação, cotação em leilão (Bid) e aprovação em alçadas de fretes expressos, extinguindo e-mails e PFRs manuais. Em faturamento, acelera a conversão de fretes urgentes (SLAs de 30–40 min) e garante a cobrança de taxas extras pós-pedido (diárias/horas paradas); em custo, reduz o valor do frete via aglutinação de cargas em raio de 150 km, leilão simultâneo (60% Preço / 40% Tempo) e trava contra desvios > 10% da média histórica; e no qualitativo, centraliza auditoria (\"Pasta Digital\"), segurança Anti-IDOR e parametrização sem hardcode.",
@@ -15871,7 +16410,7 @@
       "progress": 82,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-03T14:43:10.995Z",
+      "azureLastUpdated": "2026-12-08T21:26:38.335Z",
       "currentIterationName": "SPRINT 7a",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -21975,7 +22514,7 @@
       "progress": 91,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-03T14:43:13.896Z",
+      "azureLastUpdated": "2026-12-08T21:26:40.842Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -24237,7 +24776,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:14.696Z",
+      "azureLastUpdated": "2026-12-08T21:26:41.493Z",
       "currentIterationName": null,
       "ragStatus": "green",
       "varianceDays": 0,
@@ -25098,10 +25637,10 @@
       "progress": 87,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 20.",
-      "azureLastUpdated": "2026-12-03T14:43:15.689Z",
+      "azureLastUpdated": "2026-12-08T21:26:42.565Z",
       "currentIterationName": "Iteration 20",
       "ragStatus": "red",
-      "varianceDays": 252,
+      "varianceDays": 255,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
@@ -29945,467 +30484,168 @@
       "currentMilestone": "Desenvolvimento",
       "agreedDates": {
         "start": "2026-08-09",
-        "end": "2026-11-30"
+        "end": "2026-12-31"
       },
       "plannedDates": {
         "start": "2026-08-09",
-        "end": "2026-11-30"
+        "end": "2026-12-31"
       },
       "executedDates": {
         "start": "2026-08-09",
         "end": null
       },
-      "progress": 53,
+      "progress": 79,
       "manualRagStatus": "auto",
-      "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Sprint 5.",
-      "azureLastUpdated": "2026-12-03T14:43:16.004Z",
+      "executiveSummary": "Definição das rotas de integração e protocolo de mensageria assíncrona.",
+      "azureLastUpdated": "2026-12-08T21:26:42.982Z",
       "currentIterationName": "Sprint 6",
-      "ragStatus": "red",
-      "varianceDays": 74,
+      "ragStatus": "green",
+      "varianceDays": 0,
       "hasManualProgress": false,
       "hasManualPlannedDates": true,
       "activities": [
         {
-          "id": "6385",
-          "azureId": 6385,
-          "title": "Segurança, Autenticação, Cadastros Base & Multi-Tenancy (Fundação)",
-          "fullTitle": "#6385 [QA Core] Segurança, Autenticação, Cadastros Base & Multi-Tenancy (Fundação)",
-          "rawTitle": "[QA Core] Segurança, Autenticação, Cadastros Base & Multi-Tenancy (Fundação)",
-          "type": "Epic",
-          "state": "Active",
-          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "id": "6986",
+          "azureId": 6986,
+          "title": "Padronização e Testes Visuais de Componentes do Design System",
+          "fullTitle": "#6986 Padronização e Testes Visuais de Componentes do Design System",
+          "rawTitle": "Padronização e Testes Visuais de Componentes do Design System",
+          "type": "User Story",
+          "state": "Closed",
+          "assignedTo": "Thiago Rodrigues do Nascimento Silva",
           "eapPhase": "Homologação",
           "month": "SET / 26",
-          "startDate": "2026-08-09",
-          "targetDate": "2026-09-28",
-          "dateStr": "28/09/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 64,
+          "startDate": "2026-09-21",
+          "targetDate": "2026-09-25",
+          "dateStr": "25/09/2026",
+          "ilcHours": 94,
+          "ilcHoursTotal": 94,
+          "clientHours": 0,
+          "status": "completed",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 6987,
+              "title": "[FE] [HOME/HEADER] Padronização e Testes Visuais de Componentes do Design System",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
+              "originalEstimate": 21,
+              "completedWork": 21,
+              "startDate": "2026-09-10",
+              "targetDate": "2026-09-14"
+            },
+            {
+              "id": 7090,
+              "title": "[FE] ROC - Padronização de Componentes do Design System",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
+              "originalEstimate": 15,
+              "completedWork": 15,
+              "startDate": "2026-09-14",
+              "targetDate": "2026-09-16"
+            },
+            {
+              "id": 7113,
+              "title": "[FE][ROC] Colunas Customizadas",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
+              "originalEstimate": 48,
+              "completedWork": 48,
+              "startDate": "2026-09-16",
+              "targetDate": "2026-09-24"
+            },
+            {
+              "id": 7116,
+              "title": "[BE] SALVAR COLUNAS AUTOMATICAMENTE AO LOGAR  NO MODULO",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
+              "originalEstimate": 10,
+              "completedWork": 10,
+              "startDate": "2026-09-21",
+              "targetDate": "2026-09-22"
+            }
+          ]
+        },
+        {
+          "id": "8155",
+          "azureId": 8155,
+          "title": "NOVOS COMPONENTES",
+          "fullTitle": "#8155 [DS] NOVOS COMPONENTES",
+          "rawTitle": "[DS] NOVOS COMPONENTES",
+          "type": "User Story",
+          "state": "Active",
+          "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
+          "eapPhase": "Desenvolvimento",
+          "month": "DEZ / 26",
+          "startDate": "2026-11-30",
+          "targetDate": "2026-12-31",
+          "dateStr": "31/12/2026",
+          "ilcHours": 64,
+          "ilcHoursTotal": 69,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": true,
+          "isDelayed": false,
           "isTightMargin": false,
           "linkedTasks": [
             {
-              "id": 6388,
-              "title": "TC_CORE_001 - Autenticação com credenciais válidas e geração de Token JWT",
+              "id": 8156,
+              "title": "[DS] CRIAÇÃO DE NOVOS COMPONENTES PARA O DESIGN SYSTEM",
               "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-13",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6389,
-              "title": "TC_CORE_002 - Bloqueio de conta após 5 tentativas de login com senha incorreta",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6392,
-              "title": "TC_CORE_006 - Cadastrar Empresa Fornecedora vinculada a um Grupo Econômico",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6703,
-              "title": "[QA] Validação de Cadastro de Empresas, CNPJ/IE e Vínculos (TC_EMP_001 a 005)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
               "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-25"
+              "completedWork": 8,
+              "startDate": "2026-11-26",
+              "targetDate": "2026-11-27"
             },
             {
-              "id": 6704,
-              "title": "[QA] Testes de Filtros de Pesquisa e Responsividade da Grid (TC_EMP_006 a 010)",
+              "id": 8171,
+              "title": "[DS] INICIANDO A COMPONETIZAÇÃO INTEGRATOR - ROC - PEDIDOS",
               "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-25"
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
+              "originalEstimate": 32,
+              "completedWork": 32,
+              "startDate": "2026-11-30",
+              "targetDate": "2026-12-03"
             },
             {
-              "id": 6394,
-              "title": "TC_CORE_005 - Impedir visualização de dados de empresas concorrentes (Isolamento Multi-tenant)",
+              "id": 8259,
+              "title": "[DS] TELA GESTÃO EMBARCADA",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
+              "originalEstimate": 24,
+              "completedWork": 24,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-07"
+            },
+            {
+              "id": 8260,
+              "title": "[DS] TELA PROMESSA DE ENTREGA",
               "type": "Task",
               "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
+              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
               "originalEstimate": 0,
               "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
+              "startDate": "2026-10-18",
+              "targetDate": "2026-10-31"
             },
             {
-              "id": 6397,
-              "title": "TC_CORE_003 - Bloqueio de rota Angular não autorizada pelo Route Guard",
+              "id": 8442,
+              "title": "[DS] TELA GESTÃO EMBARCADA - MOBILE",
               "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
+              "state": "Active",
+              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
+              "originalEstimate": 5,
               "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6398,
-              "title": "TC_CORE_004 - Bloqueio de API REST sem cabeçalho de autorização",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6698,
-              "title": "[QA] Validação da Matriz de Permissões e Telas por Papel (TC_PERF_001 a 005)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-20"
-            },
-            {
-              "id": 6699,
-              "title": "[QA] Testes de Bloqueio de Rotas Angular e APIs REST (TC_PERF_006 a 010)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-20"
-            },
-            {
-              "id": 6688,
-              "title": "[QA] Execução de Testes Funcionais Positivos de Usuários (TC_USER_001 a 004)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6689,
-              "title": "[QA] Execução de Testes Negativos e Validações de Campos (TC_USER_005 a 010)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6690,
-              "title": "[QA] Testes de Segurança, Hash de Senha e Multi-Tenancy (TC_USER_011 a 015)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6709,
-              "title": "[QA] Validação de Cadastro de Grupos Econômicos e Associação (TC_GRP_001 a 004)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-28"
-            },
-            {
-              "id": 6710,
-              "title": "[QA] Testes de Isolamento e Visibilidade Consolidada por Grupo (TC_GRP_005 a 008)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-28"
-            },
-            {
-              "id": 6401,
-              "title": "[DEVOPS] Preparar servidor para executar branch develop de integrator-web",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Francisco Molaia Santos",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-09",
-              "targetDate": "2026-08-22"
-            }
-          ]
-        },
-        {
-          "id": "6386",
-          "azureId": 6386,
-          "title": "Marco 1 - Autenticação, Gestão de Sessão & SSO",
-          "fullTitle": "#6386 [QA - Autenticação] Marco 1 - Autenticação, Gestão de Sessão & SSO",
-          "rawTitle": "[QA - Autenticação] Marco 1 - Autenticação, Gestão de Sessão & SSO",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": null,
-          "eapPhase": "Homologação",
-          "month": "SET / 26",
-          "startDate": "2026-08-13",
-          "targetDate": "2026-09-05",
-          "dateStr": "05/09/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 0,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 6388,
-              "title": "TC_CORE_001 - Autenticação com credenciais válidas e geração de Token JWT",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-13",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6389,
-              "title": "TC_CORE_002 - Bloqueio de conta após 5 tentativas de login com senha incorreta",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            }
-          ]
-        },
-        {
-          "id": "6390",
-          "azureId": 6390,
-          "title": "Marco 2 - Gestão de Acessos & Entidades Base (Usuários, Perfis, Empresas e Grupos)",
-          "fullTitle": "#6390 [QA - Cadastros Base] Marco 2 - Gestão de Acessos & Entidades Base (Usuários, Perfis, Empresas e Grupos)",
-          "rawTitle": "[QA - Cadastros Base] Marco 2 - Gestão de Acessos & Entidades Base (Usuários, Perfis, Empresas e Grupos)",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": null,
-          "eapPhase": "Homologação",
-          "month": "SET / 26",
-          "startDate": "2026-09-01",
-          "targetDate": "2026-09-30",
-          "dateStr": "30/09/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 64,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 6392,
-              "title": "TC_CORE_006 - Cadastrar Empresa Fornecedora vinculada a um Grupo Econômico",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6703,
-              "title": "[QA] Validação de Cadastro de Empresas, CNPJ/IE e Vínculos (TC_EMP_001 a 005)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-25"
-            },
-            {
-              "id": 6704,
-              "title": "[QA] Testes de Filtros de Pesquisa e Responsividade da Grid (TC_EMP_006 a 010)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-25"
-            },
-            {
-              "id": 6394,
-              "title": "TC_CORE_005 - Impedir visualização de dados de empresas concorrentes (Isolamento Multi-tenant)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6397,
-              "title": "TC_CORE_003 - Bloqueio de rota Angular não autorizada pelo Route Guard",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6398,
-              "title": "TC_CORE_004 - Bloqueio de API REST sem cabeçalho de autorização",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-23",
-              "targetDate": "2026-09-05"
-            },
-            {
-              "id": 6698,
-              "title": "[QA] Validação da Matriz de Permissões e Telas por Papel (TC_PERF_001 a 005)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-20"
-            },
-            {
-              "id": 6699,
-              "title": "[QA] Testes de Bloqueio de Rotas Angular e APIs REST (TC_PERF_006 a 010)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-20"
-            },
-            {
-              "id": 6688,
-              "title": "[QA] Execução de Testes Funcionais Positivos de Usuários (TC_USER_001 a 004)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6689,
-              "title": "[QA] Execução de Testes Negativos e Validações de Campos (TC_USER_005 a 010)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6690,
-              "title": "[QA] Testes de Segurança, Hash de Senha e Multi-Tenancy (TC_USER_011 a 015)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-15"
-            },
-            {
-              "id": 6709,
-              "title": "[QA] Validação de Cadastro de Grupos Econômicos e Associação (TC_GRP_001 a 004)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-28"
-            },
-            {
-              "id": 6710,
-              "title": "[QA] Testes de Isolamento e Visibilidade Consolidada por Grupo (TC_GRP_005 a 008)",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Luis Carlos Oliveira Santos Junior",
-              "originalEstimate": 6,
-              "completedWork": 0,
-              "startDate": "2026-09-01",
-              "targetDate": "2026-09-28"
-            }
-          ]
-        },
-        {
-          "id": "6399",
-          "azureId": 6399,
-          "title": "Marco 4 - Infraestrutura & Preparação de Servidores",
-          "fullTitle": "#6399 [QA - Infraestrutura] Marco 4 - Infraestrutura & Preparação de Servidores",
-          "rawTitle": "[QA - Infraestrutura] Marco 4 - Infraestrutura & Preparação de Servidores",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": null,
-          "eapPhase": "Homologação",
-          "month": "AGO / 26",
-          "startDate": "2026-08-09",
-          "targetDate": "2026-08-22",
-          "dateStr": "22/08/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 0,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 6401,
-              "title": "[DEVOPS] Preparar servidor para executar branch develop de integrator-web",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Francisco Molaia Santos",
-              "originalEstimate": 0,
-              "completedWork": 0,
-              "startDate": "2026-08-09",
-              "targetDate": "2026-08-22"
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
             }
           ]
         },
@@ -30416,18 +30656,18 @@
           "fullTitle": "#6438 [QA - Design System] Validação e Homologação dos Componentes do Design System",
           "rawTitle": "[QA - Design System] Validação e Homologação dos Componentes do Design System",
           "type": "User Story",
-          "state": "New",
+          "state": "Closed",
           "assignedTo": "Thiago Rodrigues do Nascimento Silva",
           "eapPhase": "Homologação",
           "month": "OUT / 26",
-          "startDate": "2026-08-13",
+          "startDate": "2026-09-10",
           "targetDate": "2026-10-26",
           "dateStr": "26/10/2026",
           "ilcHours": 50,
           "ilcHoursTotal": 50,
           "clientHours": 0,
-          "status": "planned",
-          "isDelayed": true,
+          "status": "completed",
+          "isDelayed": false,
           "isTightMargin": false,
           "linkedTasks": [
             {
@@ -30486,131 +30726,19 @@
               "targetDate": "2026-10-26"
             }
           ]
-        },
-        {
-          "id": "6986",
-          "azureId": 6986,
-          "title": "Padronização e Testes Visuais de Componentes do Design System",
-          "fullTitle": "#6986 Padronização e Testes Visuais de Componentes do Design System",
-          "rawTitle": "Padronização e Testes Visuais de Componentes do Design System",
-          "type": "User Story",
-          "state": "Active",
-          "assignedTo": "Thiago Rodrigues do Nascimento Silva",
-          "eapPhase": "Homologação",
-          "month": "SET / 26",
-          "startDate": "2026-09-10",
-          "targetDate": "2026-09-24",
-          "dateStr": "24/09/2026",
-          "ilcHours": 94,
-          "ilcHoursTotal": 94,
-          "clientHours": 0,
-          "status": "in-progress",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 6987,
-              "title": "[FE] [HOME/HEADER] Padronização e Testes Visuais de Componentes do Design System",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
-              "originalEstimate": 21,
-              "completedWork": 21,
-              "startDate": "2026-09-10",
-              "targetDate": "2026-09-14"
-            },
-            {
-              "id": 7090,
-              "title": "[FE] ROC - Padronização de Componentes do Design System",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
-              "originalEstimate": 15,
-              "completedWork": 15,
-              "startDate": "2026-09-14",
-              "targetDate": "2026-09-16"
-            },
-            {
-              "id": 7113,
-              "title": "[FE][ROC] Colunas Customizadas",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
-              "originalEstimate": 48,
-              "completedWork": 48,
-              "startDate": "2026-09-16",
-              "targetDate": "2026-09-24"
-            },
-            {
-              "id": 7116,
-              "title": "[BE] SALVAR COLUNAS AUTOMATICAMENTE AO LOGAR  NO MODULO",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Thiago Rodrigues do Nascimento Silva",
-              "originalEstimate": 10,
-              "completedWork": 10,
-              "startDate": "2026-09-21",
-              "targetDate": "2026-09-22"
-            }
-          ]
-        },
-        {
-          "id": "8155",
-          "azureId": 8155,
-          "title": "NOVOS COMPONENTES",
-          "fullTitle": "#8155 [DS] NOVOS COMPONENTES",
-          "rawTitle": "[DS] NOVOS COMPONENTES",
-          "type": "User Story",
-          "state": "New",
-          "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
-          "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
-          "startDate": "2026-11-26",
-          "targetDate": "2026-11-30",
-          "dateStr": "30/11/2026",
-          "ilcHours": 8,
-          "ilcHoursTotal": 16,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
-          "linkedTasks": [
-            {
-              "id": 8156,
-              "title": "[DS] CRIAÇÃO DE NOVOS COMPONENTES PARA O DESIGN SYSTEM",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
-              "originalEstimate": 8,
-              "completedWork": 8,
-              "startDate": "2026-11-26",
-              "targetDate": "2026-11-27"
-            },
-            {
-              "id": 8171,
-              "title": "[DS] INICIANDO A COMPONETIZAÇÃO INTEGRATOR - ROC - PEDIDOS",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Thiago Rodrigues Do Nascimento Silva",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-11-30",
-              "targetDate": "2026-11-30"
-            }
-          ]
         }
       ],
       "hours": {
         "agreed": 128,
         "agreedHours": 128,
-        "planned": 288,
-        "executed": 152,
+        "planned": 213,
+        "executed": 208,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 288,
-        "ilcExecuted": 152,
-        "totalPlanned": 288,
-        "totalExecuted": 152,
+        "ilcPlanned": 213,
+        "ilcExecuted": 208,
+        "totalPlanned": 213,
+        "totalExecuted": 208,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -30623,21 +30751,21 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 16,
-            "executed": 8,
-            "percentage": 50,
+            "planned": 69,
+            "executed": 64,
+            "percentage": 93,
             "completed": false,
             "deliverablesTotal": 1,
             "deliverablesCompleted": 0
           },
           {
             "phase": "Homologação",
-            "planned": 272,
+            "planned": 144,
             "executed": 144,
-            "percentage": 53,
-            "completed": false,
-            "deliverablesTotal": 6,
-            "deliverablesCompleted": 0
+            "percentage": 100,
+            "completed": true,
+            "deliverablesTotal": 2,
+            "deliverablesCompleted": 2
           },
           {
             "phase": "Treinamento",
@@ -30660,16 +30788,16 @@
         ]
       },
       "azureOriginal": {
-        "ilcPlanned": 224,
-        "ilcExecuted": 152,
-        "progress": 53,
+        "ilcPlanned": 213,
+        "ilcExecuted": 208,
+        "progress": 79,
         "agreedDates": {
           "start": "2026-08-09",
-          "end": "2026-11-30"
+          "end": "2026-12-31"
         },
         "plannedDates": {
           "start": "2026-08-09",
-          "end": "2026-11-30"
+          "end": "2026-12-31"
         }
       },
       "lockedFields": {
@@ -30677,9 +30805,7 @@
         "progress": true,
         "dates": true
       },
-      "inconsistencies": [
-        "DELAYED_ITEMS"
-      ],
+      "inconsistencies": [],
       "hasManualIlcHours": true,
       "priority": "P3",
       "systems": [
@@ -30710,28 +30836,34 @@
       },
       "monthlyHours": [
         {
+          "monthKey": "2026-12",
+          "label": "Dez/26",
+          "hours": 56,
+          "percent": 26.9
+        },
+        {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 8,
-          "percent": 5.3
+          "percent": 3.8
         },
         {
           "monthKey": "2026-10",
           "label": "Out/26",
           "hours": 24,
-          "percent": 15.8
+          "percent": 11.5
         },
         {
           "monthKey": "2026-09",
           "label": "Set/26",
           "hours": 94,
-          "percent": 61.8
+          "percent": 45.2
         },
         {
           "monthKey": "2026-08",
           "label": "Ago/26",
           "hours": 26,
-          "percent": 17.1
+          "percent": 12.5
         }
       ]
     },
@@ -30760,9 +30892,54 @@
       "progress": 72,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve a instalação do app via APK por Luis Carlos para homologação (Task 7482), a liberação da versão iOS para teste interno em 26/11 e a publicação dos endpoints da Fase 2 de push notification em homologação por Francisco Molaia (Task 7867). No período, Marco solicitou o incremento de uma visão gerencial/analítica no app e apontou que a API ainda retorna dados desatualizados (de agosto); porém, Mike Andrade pausou temporariamente a integração do push e a nova visão gerencial para priorizar demandas urgentes do Smart Tracking, enquanto Silvio Torres assumiu a atualização da API para após a auditoria de viagens.",
-      "azureLastUpdated": "2026-12-03T14:43:12.806Z",
+      "azureLastUpdated": "2026-12-08T21:26:39.968Z",
       "currentIterationName": "Iteration 1",
       "activities": [
+        {
+          "id": "7768",
+          "azureId": 7768,
+          "title": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
+          "fullTitle": "#7768 Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
+          "rawTitle": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
+          "type": "User Story",
+          "state": "Closed",
+          "assignedTo": "Francisco Molaia Santos",
+          "eapPhase": "Desenvolvimento",
+          "month": "NOV / 26",
+          "startDate": "2026-11-23",
+          "targetDate": "2026-11-27",
+          "dateStr": "27/11/2026",
+          "ilcHours": 37,
+          "ilcHoursTotal": 28,
+          "clientHours": 0,
+          "status": "completed",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 7819,
+              "title": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 12,
+              "completedWork": 19,
+              "startDate": "2026-11-19",
+              "targetDate": "2026-11-25"
+            },
+            {
+              "id": 7867,
+              "title": "QA | Homologar microserviço de notificações e acompanhar produção assistida",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 16,
+              "completedWork": 18,
+              "startDate": "2026-11-25",
+              "targetDate": "2026-11-27"
+            }
+          ]
+        },
         {
           "id": "7336",
           "azureId": 7336,
@@ -31109,51 +31286,6 @@
           ]
         },
         {
-          "id": "7768",
-          "azureId": 7768,
-          "title": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
-          "fullTitle": "#7768 Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
-          "rawTitle": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
-          "type": "User Story",
-          "state": "Active",
-          "assignedTo": "Francisco Molaia Santos",
-          "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
-          "startDate": "2026-11-23",
-          "targetDate": "2026-11-27",
-          "dateStr": "27/11/2026",
-          "ilcHours": 37,
-          "ilcHoursTotal": 28,
-          "clientHours": 0,
-          "status": "in-progress",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 7819,
-              "title": "Fase 2 | Implementação de Push Notifications via Azure Notification Hubs",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Francisco Molaia Santos",
-              "originalEstimate": 12,
-              "completedWork": 19,
-              "startDate": "2026-11-19",
-              "targetDate": "2026-11-25"
-            },
-            {
-              "id": 7867,
-              "title": "QA | Homologar microserviço de notificações e acompanhar produção assistida",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Francisco Molaia Santos",
-              "originalEstimate": 16,
-              "completedWork": 18,
-              "startDate": "2026-11-25",
-              "targetDate": "2026-11-27"
-            }
-          ]
-        },
-        {
           "id": "7340",
           "azureId": 7340,
           "title": "Publicação na loja (Cockpit + Tracking + Telas comuns)",
@@ -31317,8 +31449,8 @@
           "ilcHoursTotal": 16,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 7484,
@@ -31414,7 +31546,7 @@
             "percentage": 103,
             "completed": false,
             "deliverablesTotal": 4,
-            "deliverablesCompleted": 1
+            "deliverablesCompleted": 2
           },
           {
             "phase": "Homologação",
@@ -31446,7 +31578,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 9,
+      "varianceDays": 12,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -31523,7 +31655,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "O projeto  não foi citado nas dailys nem nas atas entre 25/11 e 02/12 (2026.12.02 Ata Daily.md), não havendo registro de avanços, tarefas ou pendências no período.",
-      "azureLastUpdated": "2026-12-03T14:42:57.832Z",
+      "azureLastUpdated": "2026-12-08T21:26:25.593Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -32630,7 +32762,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Pendente atualização do projeto no Azure",
-      "azureLastUpdated": "2026-12-03T14:43:02.400Z",
+      "azureLastUpdated": "2026-12-08T21:26:29.987Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -33198,7 +33330,7 @@
       "progress": 6,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto não teve avanços de documentação ou desenvolvimento porque permaneceu congelado por solicitação do cliente/solicitante, conforme registrado nas atas desde 27/11 até 02/12.",
-      "azureLastUpdated": "2026-12-03T14:42:54.666Z",
+      "azureLastUpdated": "2026-12-08T21:26:23.310Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -33342,10 +33474,10 @@
         "start": "2026-08-01",
         "end": null
       },
-      "progress": 76,
+      "progress": 77,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Lucas Maier iniciou o MVP de dashboards em HTML, acompanhou o faturamento (Boge e Smart Tracking), levantou custos/licenças da DRE e conduziu reuniões com a Lattine sobre o Microsoft Fabric — contando com o dimensionamento das views entregue por Francisco Molaia (Task 798/7998) e definindo hoje iniciar simulação de consumo no trial do Fabric F64. No BI da Boge, Francisco entregou a view V3 (seguindo também na Task 7862) e Lucas já testa as regras no Power BI Online hoje (02/12), enquanto Tiago Figueiredo segue pendente da validação operacional do BI / SLA 5",
-      "azureLastUpdated": "2026-12-03T14:42:55.988Z",
+      "azureLastUpdated": "2026-12-08T21:26:24.224Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -33444,8 +33576,8 @@
           "ilcHoursTotal": 6,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 7998,
@@ -33481,12 +33613,12 @@
           "state": "New",
           "assignedTo": "Lucas Maier Gomes Bruno",
           "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
+          "month": "DEZ / 26",
           "startDate": "2026-11-26",
-          "targetDate": "2026-11-30",
-          "dateStr": "30/11/2026",
-          "ilcHours": 9,
-          "ilcHoursTotal": 12,
+          "targetDate": "2026-12-08",
+          "dateStr": "08/12/2026",
+          "ilcHours": 16,
+          "ilcHoursTotal": 15,
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
@@ -33502,6 +33634,17 @@
               "completedWork": 9,
               "startDate": "2026-11-26",
               "targetDate": "2026-11-30"
+            },
+            {
+              "id": 8314,
+              "title": "Transit Time: View: VW_BI_PERF_ENTREGA_PONTO_V2 - AJUSTES SOLICITADOS",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 3,
+              "completedWork": 7,
+              "startDate": "2026-12-04",
+              "targetDate": "2026-12-08"
             }
           ]
         },
@@ -33557,8 +33700,8 @@
           "ilcHoursTotal": 0,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": []
         }
       ],
@@ -33576,9 +33719,9 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 24,
-        "ilcExecuted": 23,
-        "progress": 76,
+        "ilcPlanned": 27,
+        "ilcExecuted": 30,
+        "progress": 77,
         "agreedDates": {
           "start": "2026-11-01",
           "end": "2026-12-31"
@@ -33592,14 +33735,14 @@
       "hours": {
         "agreed": 0,
         "agreedHours": 0,
-        "planned": 24,
-        "executed": 23,
+        "planned": 27,
+        "executed": 30,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 24,
-        "ilcExecuted": 23,
-        "totalPlanned": 24,
-        "totalExecuted": 23,
+        "ilcPlanned": 27,
+        "ilcExecuted": 30,
+        "totalPlanned": 27,
+        "totalExecuted": 30,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -33612,9 +33755,9 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 24,
-            "executed": 23,
-            "percentage": 96,
+            "planned": 27,
+            "executed": 30,
+            "percentage": 111,
             "completed": false,
             "deliverablesTotal": 6,
             "deliverablesCompleted": 2
@@ -33649,7 +33792,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 12,
+      "varianceDays": 15,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -33658,10 +33801,16 @@
       "category": "maintenance",
       "monthlyHours": [
         {
+          "monthKey": "2026-12",
+          "label": "Dez/26",
+          "hours": 7,
+          "percent": 23.3
+        },
+        {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 23,
-          "percent": 100
+          "percent": 76.7
         }
       ]
     },
@@ -33687,10 +33836,10 @@
         "start": "2026-08-01",
         "end": null
       },
-      "progress": 64,
+      "progress": 65,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, Francisco Molaia avançou na configuração de DNS/NGINX das novas URLs ilc.com.br (US 8179, faltando validação em QA), verificou uma view solicitada por Lucas (Task 8212), acompanhou falhas na subida de arquivos do Gestão MD e criou a US 8181 no Zammad para configurar os perfis de chamada com base na planilha de 38 tipos recebida do Tiago Figueiredo. Seguem pendentes o agendamento de reunião com Denis/Marco sobre o SQL CCM e a definição pelo Andrei de quem assumirá a validação em QA do relatório do Fernando",
-      "azureLastUpdated": "2026-12-03T14:43:11.973Z",
+      "azureLastUpdated": "2026-12-08T21:26:39.056Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -33707,13 +33856,24 @@
           "startDate": "2026-12-02",
           "targetDate": "2026-12-02",
           "dateStr": "02/12/2026",
-          "ilcHours": 1,
-          "ilcHoursTotal": 1,
+          "ilcHours": 5,
+          "ilcHoursTotal": 5,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
+            {
+              "id": 8154,
+              "title": "Erro ao solicitar troca de senha",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
             {
               "id": 8214,
               "title": "[DEV] Corrigir checagem de raio pelos clientes da operação GE",
@@ -33741,8 +33901,8 @@
           "startDate": "2026-12-01",
           "targetDate": "2026-12-31",
           "dateStr": "31/12/2026",
-          "ilcHours": 5,
-          "ilcHoursTotal": 9,
+          "ilcHours": 15,
+          "ilcHoursTotal": 16,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
@@ -33785,12 +33945,45 @@
               "id": 8258,
               "title": "Sustentação | Corrigir horário de chegada por fornecedor no relatório INT0054",
               "type": "Task",
-              "state": "Active",
+              "state": "QA",
               "assignedTo": "Francisco Molaia Santos",
               "originalEstimate": 4,
-              "completedWork": 0,
+              "completedWork": 3,
               "startDate": "2026-12-03",
               "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8263,
+              "title": "Sustentação | Habilitar inclusão de embalagens críticas no Portal Integrator",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8375,
+              "title": "Sustentação | Analisar chegada de origem em branco no relatório INT0054",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-07",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8446,
+              "title": "DevOps | Restabelecer o deploy e o login do Portal Integrator em HML",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-08",
+              "targetDate": "2026-12-08"
             }
           ]
         },
@@ -33808,13 +34001,113 @@
           "startDate": "2026-12-01",
           "targetDate": "2026-12-11",
           "dateStr": "11/12/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 0,
+          "ilcHours": 22,
+          "ilcHoursTotal": 34,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
           "isTightMargin": false,
-          "linkedTasks": []
+          "linkedTasks": [
+            {
+              "id": 8291,
+              "title": "TL | Zammad — Análise de requisitos e inventário técnico do ambiente",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-01",
+              "targetDate": "2026-12-01"
+            },
+            {
+              "id": 8292,
+              "title": "TL | Zammad — Definição da matriz de atendimento e arquitetura de grupos",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-01",
+              "targetDate": "2026-12-01"
+            },
+            {
+              "id": 8293,
+              "title": "Back-End | Zammad — Desenvolvimento da automação Configuration as Code e Dry Run",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-01",
+              "targetDate": "2026-12-01"
+            },
+            {
+              "id": 8304,
+              "title": "Back-End | Zammad — Desenvolvimento do executor controlado e testes de integração",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8307,
+              "title": "DevOps | Zammad — Backup completo PRD e preparação de contingência",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8310,
+              "title": "TL | Zammad — Análise de riscos, contingência e prontidão operacional",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8311,
+              "title": "DevOps | Zammad — Revalidação PRD e preparação do plano executável do Lote A",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8312,
+              "title": "Back-End | Zammad — Adequação e fortalecimento da segurança do executor de implantação PRD",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 5,
+              "completedWork": 5,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8313,
+              "title": "DevOps | Zammad — Preparação da custódia Windows e ambiente seguro de implantação",
+              "type": "Task",
+              "state": "Active",
+              "assignedTo": "Francisco Molaia Santos",
+              "originalEstimate": 12,
+              "completedWork": 0,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-07"
+            }
+          ]
         },
         {
           "id": "8179",
@@ -33834,8 +34127,8 @@
           "ilcHoursTotal": 16,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8180,
@@ -33868,8 +34161,8 @@
           "ilcHoursTotal": 22,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8178,
@@ -34072,8 +34365,8 @@
           "ilcHoursTotal": 0,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": []
         },
         {
@@ -34094,8 +34387,8 @@
           "ilcHoursTotal": 7,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 7541,
@@ -34314,9 +34607,9 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 90,
-        "ilcExecuted": 80,
-        "progress": 64,
+        "ilcPlanned": 135,
+        "ilcExecuted": 116,
+        "progress": 65,
         "agreedDates": {
           "start": "2026-10-26",
           "end": "2026-12-31"
@@ -34330,14 +34623,14 @@
       "hours": {
         "agreed": 0,
         "agreedHours": 0,
-        "planned": 90,
-        "executed": 80,
+        "planned": 135,
+        "executed": 116,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 90,
-        "ilcExecuted": 80,
-        "totalPlanned": 90,
-        "totalExecuted": 80,
+        "ilcPlanned": 135,
+        "ilcExecuted": 116,
+        "totalPlanned": 135,
+        "totalExecuted": 116,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -34350,9 +34643,9 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 59,
-            "executed": 53,
-            "percentage": 90,
+            "planned": 97,
+            "executed": 79,
+            "percentage": 81,
             "completed": false,
             "deliverablesTotal": 12,
             "deliverablesCompleted": 3
@@ -34377,9 +34670,9 @@
           },
           {
             "phase": "Operação Assistida",
-            "planned": 9,
-            "executed": 5,
-            "percentage": 56,
+            "planned": 16,
+            "executed": 15,
+            "percentage": 94,
             "completed": false,
             "deliverablesTotal": 1,
             "deliverablesCompleted": 0
@@ -34387,7 +34680,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 20,
+      "varianceDays": 23,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -34398,14 +34691,14 @@
         {
           "monthKey": "2026-12",
           "label": "Dez/26",
-          "hours": 6,
-          "percent": 7.5
+          "hours": 42,
+          "percent": 36.2
         },
         {
           "monthKey": "2026-11",
           "label": "Nov/26",
           "hours": 74,
-          "percent": 92.5
+          "percent": 63.8
         }
       ]
     },
@@ -34597,8 +34890,8 @@
           "clientHours": 0,
           "status": "planned",
           "hasManualEapPhase": true,
-          "isDelayed": false,
-          "isTightMargin": true
+          "isDelayed": true,
+          "isTightMargin": false
         },
         {
           "id": "manual-act-1794403415897",
@@ -34858,7 +35151,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:49.198Z",
+      "azureLastUpdated": "2026-12-08T21:26:20.417Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -34993,7 +35286,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:55.186Z",
+      "azureLastUpdated": "2026-12-08T21:26:23.564Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -35128,7 +35421,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:57.213Z",
+      "azureLastUpdated": "2026-12-08T21:26:25.204Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -35308,7 +35601,7 @@
       "progress": 71,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:58.661Z",
+      "azureLastUpdated": "2026-12-08T21:26:26.424Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -35819,7 +36112,7 @@
       "progress": 79,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:59.217Z",
+      "azureLastUpdated": "2026-12-08T21:26:26.768Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -36728,7 +37021,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:42:59.939Z",
+      "azureLastUpdated": "2026-12-08T21:26:27.842Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -37461,7 +37754,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 01.",
-      "azureLastUpdated": "2026-12-03T14:43:00.635Z",
+      "azureLastUpdated": "2026-12-08T21:26:28.405Z",
       "currentIterationName": "SPRINT 01",
       "activities": [],
       "priority": "P2",
@@ -37596,7 +37889,7 @@
       "progress": 72,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 7a..",
-      "azureLastUpdated": "2026-12-03T14:43:01.998Z",
+      "azureLastUpdated": "2026-12-08T21:26:29.568Z",
       "currentIterationName": "SPRINT 7a.",
       "activities": [
         {
@@ -38340,7 +38633,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:02.802Z",
+      "azureLastUpdated": "2026-12-08T21:26:30.241Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -38563,12 +38856,90 @@
         "start": "2026-08-01",
         "end": null
       },
-      "progress": 66,
+      "progress": 83,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto saiu do escopo mínimo com Vitor Neves e estruturação no Azure por Luis Carlos para a construção e validação da leitura com IA centralizada no back-end de Silvio Torres. Após superar dificuldades iniciais de configuração de token no Azure em 01/12, Silvio e Mike Andrade evoluíram o prompt da IA e identificaram perda de legibilidade por compressão excessiva das fotos, passando hoje (02/12) a controlar a qualidade/tamanho das imagens via configuração remota no back-end (evitando republicações do app a cada teste), enquanto Luis atualiza a Wiki do projeto com o histórico e prompt.",
-      "azureLastUpdated": "2026-12-03T14:43:03.214Z",
+      "azureLastUpdated": "2026-12-08T21:26:30.678Z",
       "currentIterationName": "Iteration 1",
       "activities": [
+        {
+          "id": "8264",
+          "azureId": 8264,
+          "title": "Modernização visual e classificação semântica do modal Auditoria Documental da Viagem — escudo nas Ações",
+          "fullTitle": "#8264 [SmartTracking][Antifraude] Modernização visual e classificação semântica do modal Auditoria Documental da Viagem — escudo nas Ações",
+          "rawTitle": "[SmartTracking][Antifraude] Modernização visual e classificação semântica do modal Auditoria Documental da Viagem — escudo nas Ações",
+          "type": "User Story",
+          "state": "Active",
+          "assignedTo": "Vitor Neves",
+          "eapPhase": "Desenvolvimento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-03",
+          "targetDate": "2026-12-03",
+          "dateStr": "03/12/2026",
+          "ilcHours": 7.5,
+          "ilcHoursTotal": 7.5,
+          "clientHours": 0,
+          "status": "in-progress",
+          "isDelayed": true,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8265,
+              "title": "[Frontend/CSS] Incorporar antifraude-modais.css compatível com PrimeFaces 6.2 e Avalon Darkgrey",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": null,
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8266,
+              "title": "[Backend/Bean] Adequar DTOs e Managed Bean do modal Editar Marcação",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": null,
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8267,
+              "title": "[Frontend/XHTML] Atualizar modal Editar Marcação (grade 3-3-2-4, barra de resumo e botões azuis)",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": null,
+              "originalEstimate": 1.5,
+              "completedWork": 1.5,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8268,
+              "title": "[Backend/Bean] Adequar DTOs e Managed Bean do modal Auditoria Documental (Autenticidade, Leitura OCR, Ver Mapa e Perfil Auditor)",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            },
+            {
+              "id": 8269,
+              "title": "[Frontend/XHTML] Atualizar modal Auditoria documental da viagem (KPIs, 5 abas de 1 palavra, Leitura OCR, Ver Mapa e regra de perfil)",
+              "type": "Task",
+              "state": "Active",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 2,
+              "completedWork": 2,
+              "startDate": "2026-12-03",
+              "targetDate": "2026-12-03"
+            }
+          ]
+        },
         {
           "id": "8113",
           "azureId": 8113,
@@ -38594,8 +38965,8 @@
               "id": 8131,
               "title": "[OP] Acompanhar pendências, consumo e ocorrências do piloto",
               "type": "Task",
-              "state": "New",
-              "assignedTo": null,
+              "state": "Active",
+              "assignedTo": "Silvio Torres",
               "originalEstimate": 3,
               "completedWork": 0,
               "startDate": "2026-12-07",
@@ -38605,8 +38976,8 @@
               "id": 8132,
               "title": "[OP] Consolidar ocorrências e orientar a decisão de ampliação",
               "type": "Task",
-              "state": "New",
-              "assignedTo": null,
+              "state": "Active",
+              "assignedTo": "Silvio Torres",
               "originalEstimate": 3,
               "completedWork": 0,
               "startDate": "2026-12-07",
@@ -38632,8 +39003,8 @@
           "ilcHoursTotal": 2,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8129,
@@ -38650,8 +39021,8 @@
               "id": 8130,
               "title": "[OP] Demonstrar análise e tratativa à operação",
               "type": "Task",
-              "state": "New",
-              "assignedTo": null,
+              "state": "Active",
+              "assignedTo": "Silvio Torres",
               "originalEstimate": 1,
               "completedWork": 0,
               "startDate": "2026-12-04",
@@ -38677,8 +39048,8 @@
           "ilcHoursTotal": 8,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8127,
@@ -38718,12 +39089,12 @@
           "startDate": "2026-12-01",
           "targetDate": "2026-12-03",
           "dateStr": "03/12/2026",
-          "ilcHours": 8,
+          "ilcHours": 12,
           "ilcHoursTotal": 16,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8123,
@@ -38740,10 +39111,10 @@
               "id": 8124,
               "title": "[BE] Consultar eventos e comparar duração com a faixa da rota",
               "type": "Task",
-              "state": "Active",
+              "state": "Closed",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 2,
-              "completedWork": 0,
+              "completedWork": 2,
               "startDate": "2026-12-01",
               "targetDate": "2026-12-03"
             },
@@ -38762,10 +39133,10 @@
               "id": 8126,
               "title": "[FE] Exibir a evidência e o histórico por versão",
               "type": "Task",
-              "state": "Active",
+              "state": "Closed",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 2,
-              "completedWork": 0,
+              "completedWork": 2,
               "startDate": "2026-12-01",
               "targetDate": "2026-12-03"
             },
@@ -38774,7 +39145,7 @@
               "title": "[BE/AR] Definir captura de nome original e canal de envio dos anexos",
               "type": "Task",
               "state": "Active",
-              "assignedTo": null,
+              "assignedTo": "Silvio Torres",
               "originalEstimate": 4,
               "completedWork": 0,
               "startDate": "2026-12-01",
@@ -38796,12 +39167,12 @@
           "startDate": "2026-11-30",
           "targetDate": "2026-12-03",
           "dateStr": "03/12/2026",
-          "ilcHours": 21,
+          "ilcHours": 32,
           "ilcHoursTotal": 35,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8116,
@@ -38840,10 +39211,10 @@
               "id": 8119,
               "title": "[BE] Versionar prompt, schema e leitura visual Azure OpenAI no Sentinela",
               "type": "Task",
-              "state": "Active",
+              "state": "Closed",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 3,
-              "completedWork": 0,
+              "completedWork": 3,
               "startDate": "2026-11-30",
               "targetDate": "2026-12-03"
             },
@@ -38862,10 +39233,10 @@
               "id": 8121,
               "title": "[BE] Integrar a TruthScan para imagens e PDFs originais",
               "type": "Task",
-              "state": "Active",
+              "state": "Closed",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 5,
-              "completedWork": 0,
+              "completedWork": 5,
               "startDate": "2026-11-30",
               "targetDate": "2026-12-03"
             },
@@ -38906,10 +39277,10 @@
               "id": 8197,
               "title": "[BE/QA] Definir transição de simuladores para ledger e cache do piloto real",
               "type": "Task",
-              "state": "Active",
-              "assignedTo": null,
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
               "originalEstimate": 3,
-              "completedWork": 0,
+              "completedWork": 3,
               "startDate": "2026-11-30",
               "targetDate": "2026-12-03"
             }
@@ -38933,8 +39304,8 @@
           "ilcHoursTotal": 4,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8114,
@@ -38981,9 +39352,9 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 71,
-        "ilcExecuted": 30,
-        "progress": 66,
+        "ilcPlanned": 78.5,
+        "ilcExecuted": 52.5,
+        "progress": 83,
         "agreedDates": {
           "start": "2026-11-30",
           "end": "2026-12-11"
@@ -38997,14 +39368,14 @@
       "hours": {
         "agreed": 71,
         "agreedHours": 71,
-        "planned": 71,
-        "executed": 30,
+        "planned": 78.5,
+        "executed": 52.5,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 71,
-        "ilcExecuted": 30,
-        "totalPlanned": 71,
-        "totalExecuted": 30,
+        "ilcPlanned": 78.5,
+        "ilcExecuted": 52.5,
+        "totalPlanned": 78.5,
+        "totalExecuted": 52.5,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -39017,11 +39388,11 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 51,
-            "executed": 29,
-            "percentage": 57,
+            "planned": 58.5,
+            "executed": 51.5,
+            "percentage": 88,
             "completed": false,
-            "deliverablesTotal": 2,
+            "deliverablesTotal": 3,
             "deliverablesCompleted": 0
           },
           {
@@ -39053,14 +39424,16 @@
           }
         ]
       },
-      "ragStatus": "amber",
-      "varianceDays": 3,
-      "inconsistencies": [],
+      "ragStatus": "red",
+      "varianceDays": 6,
+      "inconsistencies": [
+        "DELAYED_ITEMS"
+      ],
       "monthlyHours": [
         {
           "monthKey": "2026-12",
           "label": "Dez/26",
-          "hours": 30,
+          "hours": 52.5,
           "percent": 100
         }
       ],
@@ -39112,7 +39485,7 @@
       "progress": 2,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:04.082Z",
+      "azureLastUpdated": "2026-12-08T21:26:31.536Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -39844,7 +40217,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 719,
+      "varianceDays": 722,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -39890,7 +40263,7 @@
       "progress": 65,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:04.572Z",
+      "azureLastUpdated": "2026-12-08T21:26:32.083Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -40731,7 +41104,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 1380,
+      "varianceDays": 1383,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -40826,7 +41199,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-03T14:43:06.090Z",
+      "azureLastUpdated": "2026-12-08T21:26:33.334Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -49453,7 +49826,7 @@
         ]
       },
       "ragStatus": "red",
-      "varianceDays": 1372,
+      "varianceDays": 1375,
       "inconsistencies": [
         "DELAYED_ITEMS"
       ],
@@ -49584,7 +49957,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 8 - Ajustes pós entrega.",
-      "azureLastUpdated": "2026-12-03T14:43:06.874Z",
+      "azureLastUpdated": "2026-12-08T21:26:34.029Z",
       "currentIterationName": "Sprint 8 - Ajustes pós entrega",
       "activities": [
         {
@@ -52498,7 +52871,7 @@
       "progress": 29,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 4a..",
-      "azureLastUpdated": "2026-12-03T14:43:07.239Z",
+      "azureLastUpdated": "2026-12-08T21:26:34.283Z",
       "currentIterationName": "Sprint 4a.",
       "activities": [
         {
@@ -52794,7 +53167,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:07.497Z",
+      "azureLastUpdated": "2026-12-08T21:26:34.518Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -53043,7 +53416,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:07.862Z",
+      "azureLastUpdated": "2026-12-08T21:26:34.960Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -54063,7 +54436,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Iteration 1.",
-      "azureLastUpdated": "2026-12-03T14:43:08.279Z",
+      "azureLastUpdated": "2026-12-08T21:26:35.437Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -55516,8 +55889,8 @@
       "progress": 52,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto teve o escopo estruturado no Azure por Luis Carlos, a base do back-end preparada por Silvio Torres e o fluxo offline de demonstração desenvolvido por Mike Andrade no React Native (Tasks 8159, 8175 e 8176), enquanto Vitor Neves incluiu requisitos no Wiki (checagem de cadastro prévio e exibição no portal). Contudo, a integração real permaneceu bloqueada pela não liberação da API/SDK (com conta ainda vinculada ao parceiro anterior e sem retorno do fornecedor oficial), levando Vitor e Tiago Figueiredo a realizarem nova cobrança e reunião hoje (02/12) com um fornecedor alternativo, além da definição de opções de fluxo híbrido (offline/online) solicitada pelo Marco e alinhamento de LGPD/Wiki.",
-      "azureLastUpdated": "2026-12-03T14:43:08.701Z",
-      "currentIterationName": "Iteration 1",
+      "azureLastUpdated": "2026-12-08T21:26:35.732Z",
+      "currentIterationName": "Iteration 2",
       "activities": [
         {
           "id": "8002",
@@ -55537,8 +55910,8 @@
           "ilcHoursTotal": 10,
           "clientHours": 0,
           "status": "in-progress",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8019,
@@ -55695,7 +56068,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 8032,
@@ -55739,8 +56112,8 @@
           "ilcHoursTotal": 14,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8030,
@@ -55784,8 +56157,8 @@
           "ilcHoursTotal": 12,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8028,
@@ -55829,8 +56202,8 @@
           "ilcHoursTotal": 24,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8025,
@@ -55896,8 +56269,8 @@
           "ilcHoursTotal": 30,
           "clientHours": 0,
           "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
+          "isDelayed": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8022,
@@ -56048,9 +56421,11 @@
           }
         ]
       },
-      "ragStatus": "amber",
-      "varianceDays": 2,
-      "inconsistencies": [],
+      "ragStatus": "red",
+      "varianceDays": 5,
+      "inconsistencies": [
+        "DELAYED_ITEMS"
+      ],
       "monthlyHours": [
         {
           "monthKey": "2026-12",
@@ -56112,7 +56487,7 @@
       "progress": 96,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:09.887Z",
+      "azureLastUpdated": "2026-12-08T21:26:36.928Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -57112,7 +57487,7 @@
       "progress": 80,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-03T14:43:11.471Z",
+      "azureLastUpdated": "2026-12-08T21:26:38.707Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -57949,7 +58324,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-03T14:43:12.448Z",
+      "azureLastUpdated": "2026-12-08T21:26:39.619Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -60223,7 +60598,7 @@
       "progress": 23,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 5.",
-      "azureLastUpdated": "2026-12-03T14:43:14.272Z",
+      "azureLastUpdated": "2026-12-08T21:26:41.115Z",
       "currentIterationName": "Sprint 5",
       "activities": [
         {
@@ -60684,7 +61059,7 @@
       "progress": 61,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto avançou na sincronização V1→V2, na preparação da virada de endpoint e na estruturação da documentação e casos de teste no Azure por Silvio Torres e Luis Carlos, enquanto Vitor Neves passou a enviar múltiplos compromissos de coleta/entrega por container via endpoint. Nos últimos dias (01 e 02/12), Silvio concentrou-se na subida do novo modelo de card único com vários itens e dos indicadores de proximidade de vencimento para produção, registrando hoje (02/12) os casos de teste pós-migração com previsão de conclusão da subida ainda esta semana.",
-      "azureLastUpdated": "2026-12-03T14:43:09.097Z",
+      "azureLastUpdated": "2026-12-08T21:26:36.054Z",
       "currentIterationName": "Iteration 5",
       "activities": [
         {
@@ -61242,7 +61617,7 @@
           "clientHours": 0,
           "status": "planned",
           "isDelayed": false,
-          "isTightMargin": false,
+          "isTightMargin": true,
           "linkedTasks": [
             {
               "id": 7891,
@@ -61460,7 +61835,7 @@
           }
         ]
       },
-      "ragStatus": "green",
+      "ragStatus": "amber",
       "varianceDays": 0,
       "inconsistencies": [],
       "hasManualIlcHours": true,
@@ -61496,23 +61871,23 @@
       "client": "Mirassol",
       "status": "Ativo",
       "isVisible": true,
-      "currentMilestone": "Desenvolvimento",
+      "currentMilestone": "Homologação",
       "agreedDates": {
         "start": "2026-11-23",
-        "end": "2026-12-04"
+        "end": "2026-12-25"
       },
       "plannedDates": {
         "start": "2026-11-23",
-        "end": "2026-12-04"
+        "end": "2026-12-25"
       },
       "executedDates": {
         "start": "2026-08-01",
         "end": null
       },
-      "progress": 69,
+      "progress": 78,
       "manualRagStatus": "auto",
       "executiveSummary": "Entre 25/11 e 02/12, o projeto saiu da fase de escopo mínimo com Vitor Neves e estruturação no Azure por Luis Carlos para construção avançada no back-end (Silvio Torres) e no aplicativo (Mike Andrade). Nos testes de 01/12, Vitor identificou que ofertas recentes não estavam aparecendo e solicitou a exibição do nome da transportadora nos cards; até hoje (02/12), Silvio atualizou as histórias e avançou nas regras de vínculo/tipo de veículo e perfis permitidos (frota, contratado, autônomo), enquanto Mike realiza os últimos refinamentos no app, Vitor prepara a validação do fluxo completo e Thiago Rodrigues aguarda a liberação para refinar o front-end web.",
-      "azureLastUpdated": "2026-12-03T14:43:13.299Z",
+      "azureLastUpdated": "2026-12-08T21:26:40.365Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -61526,15 +61901,15 @@
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
           "eapPhase": "Homologação",
           "month": "DEZ / 26",
-          "startDate": "2026-12-01",
-          "targetDate": "2026-12-02",
-          "dateStr": "02/12/2026",
+          "startDate": "2026-12-07",
+          "targetDate": "2026-12-18",
+          "dateStr": "18/12/2026",
           "ilcHours": 6,
           "ilcHoursTotal": 14,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": false,
-          "isTightMargin": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8083,
@@ -61544,8 +61919,8 @@
               "assignedTo": "Luis Carlos Oliveira Santos Junior",
               "originalEstimate": 6,
               "completedWork": 0,
-              "startDate": "2026-12-01",
-              "targetDate": "2026-12-02"
+              "startDate": "2026-12-14",
+              "targetDate": "2026-12-18"
             },
             {
               "id": 8084,
@@ -61566,164 +61941,42 @@
               "assignedTo": "Luis Carlos Oliveira Santos Junior",
               "originalEstimate": 2,
               "completedWork": 0,
-              "startDate": "2026-12-01",
-              "targetDate": "2026-12-02"
+              "startDate": "2026-12-14",
+              "targetDate": "2026-12-18"
             }
           ]
         },
         {
-          "id": "8061",
-          "azureId": 8061,
-          "title": "2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
-          "fullTitle": "#8061 2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
-          "rawTitle": "2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
+          "id": "8065",
+          "azureId": 8065,
+          "title": "4.1 Capacitação Operacional e Go-Live (Treinamento)",
+          "fullTitle": "#8065 4.1 Capacitação Operacional e Go-Live (Treinamento)",
+          "rawTitle": "4.1 Capacitação Operacional e Go-Live (Treinamento)",
           "type": "Feature",
-          "state": "Closed",
+          "state": "New",
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
-          "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
-          "startDate": "2026-11-25",
-          "targetDate": "2026-11-26",
-          "dateStr": "26/11/2026",
-          "ilcHours": 12,
-          "ilcHoursTotal": 12,
+          "eapPhase": "Treinamento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-14",
+          "targetDate": "2026-12-18",
+          "dateStr": "18/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 4,
           "clientHours": 0,
-          "status": "completed",
+          "status": "planned",
           "isDelayed": false,
           "isTightMargin": false,
           "linkedTasks": [
             {
-              "id": 8077,
-              "title": "[BE] Modelagem BD e endpoints CRUD / Solicitação de Captação",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 6,
-              "completedWork": 6,
-              "startDate": "2026-11-25",
-              "targetDate": "2026-11-25"
-            },
-            {
-              "id": 8078,
-              "title": "[FE-Web] Tela de Oferta de Carga: painel de demandas, filtros e Solicitar Captação",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 6,
-              "completedWork": 6,
-              "startDate": "2026-11-25",
-              "targetDate": "2026-11-26"
-            }
-          ]
-        },
-        {
-          "id": "8062",
-          "azureId": 8062,
-          "title": "2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
-          "fullTitle": "#8062 2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
-          "rawTitle": "2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
-          "type": "Feature",
-          "state": "Closed",
-          "assignedTo": "Luis Carlos Oliveira Santos Junior",
-          "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
-          "startDate": "2026-11-25",
-          "targetDate": "2026-11-30",
-          "dateStr": "30/11/2026",
-          "ilcHours": 32,
-          "ilcHoursTotal": 33,
-          "clientHours": 0,
-          "status": "completed",
-          "isDelayed": false,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 8079,
-              "title": "[BE] APIs Star Truck <-> ILC: publicar oferta, receber interesses (idempotente) e encerrar",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 8,
-              "completedWork": 8,
-              "startDate": "2026-11-25",
-              "targetDate": "2026-11-27"
-            },
-            {
-              "id": 8080,
-              "title": "[FE-Web] Divulgação com múltiplos veículos obrigatórios, carrocerias opcionais, interessados e encerramento",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 8,
-              "completedWork": 8,
-              "startDate": "2026-11-27",
-              "targetDate": "2026-11-30"
-            },
-            {
-              "id": 8187,
-              "title": "[BE/FE-Web] Usar VEICULO_TIPO e VEICULO_TIPO_CARROCERIA com seleções múltiplas",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 8,
-              "completedWork": 8,
-              "startDate": "2026-11-25",
-              "targetDate": "2026-11-30"
-            },
-            {
-              "id": 8239,
-              "title": "[FE-Web] Adicionar WhatsApp por motorista interessado com mensagem da oferta",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 3,
-              "completedWork": 3,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-02"
-            },
-            {
-              "id": 8240,
-              "title": "[FE-Web] Normalizar DDI e prefixo zero antes do DDD nos telefones dos interessados",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 1,
-              "completedWork": 1,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-02"
-            },
-            {
-              "id": 8241,
-              "title": "[QA/FE-Web] Validar WhatsApp dos interessados e publicar somente no portal de QA",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 3,
-              "completedWork": 3,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-02"
-            },
-            {
-              "id": 8242,
-              "title": "[AR/QA] Documentar WhatsApp dos interessados e registrar história, tasks e testes no Azure",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 1,
-              "completedWork": 1,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-02"
-            },
-            {
-              "id": 8243,
-              "title": "[PO/QA] Conferir manualmente o texto no WhatsApp e dar aceite operacional do botão",
+              "id": 8085,
+              "title": "[PO] Treinamento operacional das equipes Mirassol/Star Truck e Go-Live",
               "type": "Task",
               "state": "New",
               "assignedTo": "Vitor Neves",
-              "originalEstimate": 1,
+              "originalEstimate": 4,
               "completedWork": 0,
-              "startDate": "2026-11-23",
-              "targetDate": "2026-12-04"
+              "startDate": "2026-12-14",
+              "targetDate": "2026-12-18"
             }
           ]
         },
@@ -61734,19 +61987,19 @@
           "fullTitle": "#8063 2.3 Tela de Ofertas e Candidatura no App (ILC / Smart Tracking)",
           "rawTitle": "2.3 Tela de Ofertas e Candidatura no App (ILC / Smart Tracking)",
           "type": "Feature",
-          "state": "Active",
+          "state": "Closed",
           "assignedTo": "Luis Carlos Oliveira Santos Junior",
           "eapPhase": "Desenvolvimento",
           "month": "NOV / 26",
           "startDate": "2026-11-25",
           "targetDate": "2026-11-30",
           "dateStr": "30/11/2026",
-          "ilcHours": 56,
-          "ilcHoursTotal": 78,
+          "ilcHours": 69,
+          "ilcHoursTotal": 70,
           "clientHours": 0,
-          "status": "in-progress",
+          "status": "completed",
           "isDelayed": false,
-          "isTightMargin": true,
+          "isTightMargin": false,
           "linkedTasks": [
             {
               "id": 8081,
@@ -61755,7 +62008,7 @@
               "state": "Active",
               "assignedTo": "Silvio Torres",
               "originalEstimate": 8,
-              "completedWork": 0,
+              "completedWork": 7,
               "startDate": "2026-11-25",
               "targetDate": "2026-11-27"
             },
@@ -61851,10 +62104,10 @@
               "id": 8211,
               "title": "[DEV-App] Validar jornadas integradas de Ofertas no build QA sem envio externo",
               "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
+              "state": "Closed",
+              "assignedTo": "Vitor Neves",
               "originalEstimate": 6,
-              "completedWork": 0,
+              "completedWork": 6,
               "startDate": "2026-12-01",
               "targetDate": "2026-12-04"
             },
@@ -61903,28 +62156,6 @@
               "targetDate": "2026-12-02"
             },
             {
-              "id": 8225,
-              "title": "[DEV-App] Reconciliar a caixa de notificações por ID real ao receber push e retomar o app",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 4,
-              "completedWork": 0,
-              "startDate": "2026-11-23",
-              "targetDate": "2026-12-04"
-            },
-            {
-              "id": 8226,
-              "title": "[DEV-App/QA] Homologar caixa de notificações de Ofertas em Android e iOS",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 4,
-              "completedWork": 0,
-              "startDate": "2026-11-23",
-              "targetDate": "2026-12-04"
-            },
-            {
               "id": 8254,
               "title": "[BE] Push vencedor: mensagem exclusiva com código e transportador da oferta",
               "type": "Task",
@@ -61956,6 +62187,207 @@
               "completedWork": 1,
               "startDate": "2026-12-02",
               "targetDate": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "8066",
+          "azureId": 8066,
+          "title": "5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
+          "fullTitle": "#8066 5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
+          "rawTitle": "5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
+          "type": "Feature",
+          "state": "New",
+          "assignedTo": "Silvio Torres",
+          "eapPhase": "Operação Assistida",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-21",
+          "targetDate": "2026-12-25",
+          "dateStr": "25/12/2026",
+          "ilcHours": 0,
+          "ilcHoursTotal": 8,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8086,
+              "title": "[BE] Monitoramento de logs de API e suporte às primeiras captações em produção",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 8,
+              "completedWork": 0,
+              "startDate": "2026-12-21",
+              "targetDate": "2026-12-21"
+            }
+          ]
+        },
+        {
+          "id": "8061",
+          "azureId": 8061,
+          "title": "2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
+          "fullTitle": "#8061 2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
+          "rawTitle": "2.1 Gestão de Demandas e Solicitação de Captação (Transporte / Mirassol)",
+          "type": "Feature",
+          "state": "Closed",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Desenvolvimento",
+          "month": "NOV / 26",
+          "startDate": "2026-11-25",
+          "targetDate": "2026-11-26",
+          "dateStr": "26/11/2026",
+          "ilcHours": 13,
+          "ilcHoursTotal": 13,
+          "clientHours": 0,
+          "status": "completed",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8077,
+              "title": "[BE] Modelagem BD e endpoints CRUD / Solicitação de Captação",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 6,
+              "completedWork": 6,
+              "startDate": "2026-11-25",
+              "targetDate": "2026-11-25"
+            },
+            {
+              "id": 8078,
+              "title": "[FE-Web] Tela de Oferta de Carga: painel de demandas, filtros e Solicitar Captação",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 6,
+              "completedWork": 6,
+              "startDate": "2026-11-25",
+              "targetDate": "2026-11-26"
+            },
+            {
+              "id": 8290,
+              "title": "[FE] Exibir motivo de encerramento e motorista vencedor na coluna Status",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-04",
+              "targetDate": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "8062",
+          "azureId": 8062,
+          "title": "2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
+          "fullTitle": "#8062 2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
+          "rawTitle": "2.2 Divulgação, Tratativas e Encerramento (Star Truck)",
+          "type": "Feature",
+          "state": "Closed",
+          "assignedTo": "Luis Carlos Oliveira Santos Junior",
+          "eapPhase": "Desenvolvimento",
+          "month": "NOV / 26",
+          "startDate": "2026-11-25",
+          "targetDate": "2026-11-30",
+          "dateStr": "30/11/2026",
+          "ilcHours": 33,
+          "ilcHoursTotal": 33,
+          "clientHours": 0,
+          "status": "completed",
+          "isDelayed": false,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8079,
+              "title": "[BE] APIs Star Truck <-> ILC: publicar oferta, receber interesses (idempotente) e encerrar",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 8,
+              "completedWork": 8,
+              "startDate": "2026-11-25",
+              "targetDate": "2026-11-27"
+            },
+            {
+              "id": 8080,
+              "title": "[FE-Web] Divulgação com múltiplos veículos obrigatórios, carrocerias opcionais, interessados e encerramento",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 8,
+              "completedWork": 8,
+              "startDate": "2026-11-27",
+              "targetDate": "2026-11-30"
+            },
+            {
+              "id": 8187,
+              "title": "[BE/FE-Web] Usar VEICULO_TIPO e VEICULO_TIPO_CARROCERIA com seleções múltiplas",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 8,
+              "completedWork": 8,
+              "startDate": "2026-11-25",
+              "targetDate": "2026-11-30"
+            },
+            {
+              "id": 8239,
+              "title": "[FE-Web] Adicionar WhatsApp por motorista interessado com mensagem da oferta",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 3,
+              "completedWork": 3,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8240,
+              "title": "[FE-Web] Normalizar DDI e prefixo zero antes do DDD nos telefones dos interessados",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8241,
+              "title": "[QA/FE-Web] Validar WhatsApp dos interessados e publicar somente no portal de QA",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 3,
+              "completedWork": 3,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8242,
+              "title": "[AR/QA] Documentar WhatsApp dos interessados e registrar história, tasks e testes no Azure",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8243,
+              "title": "[PO/QA] Conferir manualmente o texto no WhatsApp e dar aceite operacional do botão",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Vitor Neves",
+              "originalEstimate": 1,
+              "completedWork": 1,
+              "startDate": "2026-12-04",
+              "targetDate": "2026-12-04"
             }
           ]
         },
@@ -62025,74 +62457,6 @@
               "targetDate": "2026-11-24"
             }
           ]
-        },
-        {
-          "id": "8066",
-          "azureId": 8066,
-          "title": "5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
-          "fullTitle": "#8066 5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
-          "rawTitle": "5.1 Acompanhamento Pós-Implantação (Operação Assistida)",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": "Silvio Torres",
-          "eapPhase": "Operação Assistida",
-          "month": "DEZ / 26",
-          "startDate": "2026-12-04",
-          "targetDate": "2026-12-04",
-          "dateStr": "04/12/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 8,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
-          "linkedTasks": [
-            {
-              "id": 8086,
-              "title": "[BE] Monitoramento de logs de API e suporte às primeiras captações em produção",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 8,
-              "completedWork": 0,
-              "startDate": "2026-12-04",
-              "targetDate": "2026-12-04"
-            }
-          ]
-        },
-        {
-          "id": "8065",
-          "azureId": 8065,
-          "title": "4.1 Capacitação Operacional e Go-Live (Treinamento)",
-          "fullTitle": "#8065 4.1 Capacitação Operacional e Go-Live (Treinamento)",
-          "rawTitle": "4.1 Capacitação Operacional e Go-Live (Treinamento)",
-          "type": "Feature",
-          "state": "New",
-          "assignedTo": "Vitor Neves",
-          "eapPhase": "Treinamento",
-          "month": "DEZ / 26",
-          "startDate": "2026-12-03",
-          "targetDate": "2026-12-03",
-          "dateStr": "03/12/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 4,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
-          "linkedTasks": [
-            {
-              "id": 8085,
-              "title": "[PO] Treinamento operacional das equipes Mirassol/Star Truck e Go-Live",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Vitor Neves",
-              "originalEstimate": 4,
-              "completedWork": 0,
-              "startDate": "2026-12-03",
-              "targetDate": "2026-12-03"
-            }
-          ]
         }
       ],
       "priority": "P1",
@@ -62115,30 +62479,30 @@
         "dates": true
       },
       "azureOriginal": {
-        "ilcPlanned": 163,
-        "ilcExecuted": 118,
-        "progress": 69,
+        "ilcPlanned": 156,
+        "ilcExecuted": 133,
+        "progress": 78,
         "agreedDates": {
           "start": "2026-11-23",
-          "end": "2026-12-04"
+          "end": "2026-12-25"
         },
         "plannedDates": {
           "start": "2026-11-23",
-          "end": "2026-12-04"
+          "end": "2026-12-25"
         }
       },
       "agreedHours": 67,
       "hours": {
         "agreed": 67,
         "agreedHours": 67,
-        "planned": 163,
-        "executed": 118,
+        "planned": 156,
+        "executed": 133,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 163,
-        "ilcExecuted": 118,
-        "totalPlanned": 163,
-        "totalExecuted": 118,
+        "ilcPlanned": 156,
+        "ilcExecuted": 133,
+        "totalPlanned": 156,
+        "totalExecuted": 133,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -62151,12 +62515,12 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 123,
-            "executed": 100,
-            "percentage": 81,
-            "completed": false,
+            "planned": 116,
+            "executed": 115,
+            "percentage": 99,
+            "completed": true,
             "deliverablesTotal": 3,
-            "deliverablesCompleted": 2
+            "deliverablesCompleted": 3
           },
           {
             "phase": "Homologação",
@@ -62187,8 +62551,8 @@
           }
         ]
       },
-      "ragStatus": "amber",
-      "varianceDays": 3,
+      "ragStatus": "green",
+      "varianceDays": 0,
       "inconsistencies": [],
       "hasManualIlcHours": true,
       "hasManualProgress": false,
@@ -62196,14 +62560,14 @@
         {
           "monthKey": "2026-12",
           "label": "Dez/26",
-          "hours": 67,
-          "percent": 56.8
+          "hours": 75,
+          "percent": 56.4
         },
         {
           "monthKey": "2026-11",
           "label": "Nov/26",
-          "hours": 51,
-          "percent": 43.2
+          "hours": 58,
+          "percent": 43.6
         }
       ],
       "objective": "O projeto tem como objetivo digitalizar e integrar o fluxo de captação de veículos entre a operação Transporte (Mirassol), a área de captação Star Truck e o aplicativo Smart Tracking (ILC). Na frente de Faturamento/Receita, busca aumentar a velocidade de fechamento das demandas spot (~70%+ da operação), evitando perda de cargas e preservando margem comercial (~R$ 1.600/mês estimados). Na frente de Redução de Custos, automatiza a divulgação e o retorno de interessados sem custo de novas licenças, reduzindo horas operacionais em contatos manuais e a dependência de bolsas de frete externas (~R$ 2.400/mês de economia estimada, com Payback em ~3 meses). Na frente Qualitativa, entrega maior agilidade (SLA) via Push Notification, melhor experiência para motoristas e operadores em tela dedicada, e rastreabilidade completa (governança) desde a solicitação de captação até a definição do vencedor.",
