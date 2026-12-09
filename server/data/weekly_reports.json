@@ -3,8 +3,8 @@
     "id": "2026-W50",
     "weekNumber": 50,
     "year": 2026,
-    "title": "Semana 50 / 2026",
-    "period": "03/12/2026 a 08/12/2026",
+    "title": "Semana 50 / 2026 v2",
+    "period": "03/12/2026 a 09/12/2026",
     "meetingDate": "2026-12-09",
     "executiveSummary": "No período de 03/12 a 08/12, entregamos o BI de entregas da Boge online para validação da operação, apresentamos o Frete Expresso 2.0 à John Deere (front e back finalizados, correções pontuais em curso) e concluímos a V0 da Oferta de Cargas, pronta para aprovação. A Prevenção de Fraudes Documentais já valida imagens manipuladas via IA, com versão inicial prevista até quinta-feira; a Biometria Facial segue aguardando liberação da Latini. Avançamos no Design System e nos dashboards HTML (migração ao Fabric), cancelamos o Figma e iniciamos a transição de atividades pré-férias.",
     "statusPulse": {
@@ -876,19 +876,21 @@
     ],
     "maintenanceSection": {
       "totalProjects": 3,
-      "totalHours": 23,
-      "newProjectHours": 128.1,
-      "totalPeriodHours": 151.1,
-      "maintenancePercent": 15,
-      "newProjectPercent": 85,
-      "activeSystemsCount": 2,
-      "teamMembersCount": 1,
+      "totalHours": 44,
+      "newProjectHours": 177.4,
+      "totalPeriodHours": 221.4,
+      "maintenancePercent": 20,
+      "newProjectPercent": 80,
+      "activeSystemsCount": 3,
+      "teamMembersCount": 3,
       "teamMembers": [
-        "Francisco Molaia Santos"
+        "Mike Andrade",
+        "Francisco Molaia Santos",
+        "Silvio Torres"
       ],
       "startDate": "2026-12-03",
-      "endDate": "2026-12-08",
-      "periodLabel": "03/12/2026 a 08/12/2026",
+      "endDate": "2026-12-09",
+      "periodLabel": "03/12/2026 a 09/12/2026",
       "projects": [
         {
           "id": "a7d5d8e7-c1e1-4d14-9aac-746ea346ac02",
@@ -897,8 +899,8 @@
           "client": "ILC (Interno)",
           "status": "Ativo",
           "ragStatus": "red",
-          "hoursExecuted": 0,
-          "hoursExecutedInPeriod": 0,
+          "hoursExecuted": 20,
+          "hoursExecutedInPeriod": 20,
           "lifetimeHoursExecuted": 1077,
           "hoursPlanned": 884,
           "hoursAgreed": 720,
@@ -911,14 +913,25 @@
           "teamMembers": [
             "Mike Andrade"
           ],
-          "periodTeamMembers": [],
+          "periodTeamMembers": [
+            "Mike Andrade"
+          ],
           "team": {
             "leader": "Mike Andrade",
             "members": [
               "Mike Andrade"
             ]
           },
-          "recentActivities": [],
+          "recentActivities": [
+            {
+              "id": "8582",
+              "title": "Versão 56",
+              "targetDate": "2026-12-08",
+              "hours": 20,
+              "status": "planned",
+              "assignedTo": "Mike Andrade"
+            }
+          ],
           "summary": "Cerca eletrônica e cadastro na Mirassol Geral foram restabelecidos. Pacote JSON do login foi adaptado para testes. Suporte atende chamados pontuais; melhoria na captura de viagens aguarda outros 3 projetos."
         },
         {
@@ -970,8 +983,8 @@
           "client": "ILC (Interno)",
           "status": "Ativo",
           "ragStatus": "red",
-          "hoursExecuted": 16,
-          "hoursExecutedInPeriod": 16,
+          "hoursExecuted": 17,
+          "hoursExecutedInPeriod": 17,
           "lifetimeHoursExecuted": 116,
           "hoursPlanned": 135,
           "hoursAgreed": 0,
@@ -985,7 +998,8 @@
             "Luis Carlos Oliveira Santos Junior"
           ],
           "periodTeamMembers": [
-            "Francisco Molaia Santos"
+            "Francisco Molaia Santos",
+            "Silvio Torres"
           ],
           "team": {
             "leader": "Luis Carlos Oliveira Santos Junior",
@@ -1835,11 +1849,11 @@
     ],
     "maintenanceSection": {
       "totalProjects": 3,
-      "totalHours": 365,
+      "totalHours": 456,
       "newProjectHours": 1259,
-      "totalPeriodHours": 1624,
-      "maintenancePercent": 22,
-      "newProjectPercent": 78,
+      "totalPeriodHours": 1715,
+      "maintenancePercent": 27,
+      "newProjectPercent": 73,
       "activeSystemsCount": 3,
       "teamMembersCount": 3,
       "teamMembers": [
@@ -1858,8 +1872,8 @@
           "client": "ILC (Interno)",
           "status": "Ativo",
           "ragStatus": "red",
-          "hoursExecuted": 297,
-          "hoursExecutedInPeriod": 297,
+          "hoursExecuted": 388,
+          "hoursExecutedInPeriod": 388,
           "lifetimeHoursExecuted": 1077,
           "hoursPlanned": 874,
           "hoursAgreed": 720,
@@ -1883,6 +1897,14 @@
           },
           "recentActivities": [
             {
+              "id": "8583",
+              "title": "Versão 57",
+              "targetDate": "2026-12-01",
+              "hours": 164,
+              "status": "planned",
+              "assignedTo": "Mike Andrade"
+            },
+            {
               "id": "8215",
               "title": "Configuração de resolução e qualidade das fotos por evento no Smart Tracking",
               "targetDate": "2026-12-02",
@@ -1891,12 +1913,20 @@
               "assignedTo": "Mike Andrade"
             },
             {
-              "id": "ilc---app-smart-tracking-operacional",
-              "title": "Atividades Operacionais & Suporte",
+              "id": "7775",
+              "title": "Versão 55",
               "targetDate": "2026-12-01",
-              "hours": 309,
-              "status": "in_progress",
-              "assignedTo": "Equipe de Sustentação"
+              "hours": 99,
+              "status": "planned",
+              "assignedTo": null
+            },
+            {
+              "id": "7119",
+              "title": "Versão 54",
+              "targetDate": "2026-12-01",
+              "hours": 401,
+              "status": "in-progress",
+              "assignedTo": "Mike Andrade"
             }
           ],
           "summary": "Entre 25/11 e 02/12, Mike Andrade liberou a versão Android na loja, implementou o envio do device ID no cadastro do motorista, corrigiu bugs críticos (pop-up duplo no iOS – Task 883, marcação de refeição – Tasks 898 e 8199, e bloqueio de configuração/localização latlong) e aguarda hoje a revisão da Apple para liberar o iOS. Em paralelo, Mike e Silvio Torres investigam melhorias de eficiência em geolocation e rastreamento via celular junto à integração da Cerca Eletrônica no checklist antifraude, Vitor Neves trata a abertura de task do erro \"status 500\" no \"Esqueci minha senha\" via WhatsApp, e Thiago Rodrigues aguarda retorno de teste da Mirassol sobre o bug pós-envio de formulário"
@@ -4548,11 +4578,11 @@
     ],
     "maintenanceSection": {
       "totalProjects": 3,
-      "totalHours": 261,
+      "totalHours": 177,
       "newProjectHours": 234,
-      "totalPeriodHours": 495,
-      "maintenancePercent": 53,
-      "newProjectPercent": 47,
+      "totalPeriodHours": 411,
+      "maintenancePercent": 43,
+      "newProjectPercent": 57,
       "activeSystemsCount": 4,
       "teamMembersCount": 4,
       "teamMembers": [
@@ -4572,8 +4602,8 @@
           "client": "ILC (Interno)",
           "status": "Ativo",
           "ragStatus": "red",
-          "hoursExecuted": 216,
-          "hoursExecutedInPeriod": 216,
+          "hoursExecuted": 132,
+          "hoursExecutedInPeriod": 132,
           "lifetimeHoursExecuted": 780,
           "hoursPlanned": 552,
           "hoursAgreed": 720,
@@ -4595,16 +4625,7 @@
               "Mike Andrade"
             ]
           },
-          "recentActivities": [
-            {
-              "id": "7119",
-              "title": "Versão 54",
-              "targetDate": "2026-11-11",
-              "hours": 348,
-              "status": "in-progress",
-              "assignedTo": "Mike Andrade"
-            }
-          ],
+          "recentActivities": [],
           "summary": ".O aplicativo encontra-se estabilizado em produção na versão 53 (build 150, com mais de 1.600 instalações ativas no Android), que consolidou a adequação ao Android 16, o redesenho da tela inicial, a instrumentação de diagnóstico de rastreio em segundo plano e a correção no envio do evento de fim de operação. Nas atividades de sustentação desta semana, foi concluída a correção de acessibilidade e layout para aparelhos configurados com fonte ampliada — habilitando a rolagem (scroll) nas telas de onboarding e demais fluxos em que os botões ficavam inacessíveis —, e está em andamento no backend o ajuste para limpar o cache de respostas nos formulários integrados ao Smart X, preparando um pacote unificado de atualização para homologação de QA junto à entrega da assinatura digital (ZapSign)."
         },
         {
