@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-09T15:18:17.251Z",
+  "lastSync": "2026-12-09T15:26:52.125Z",
   "projects": [
     {
       "id": "a197458f-88c5-4fec-8ce7-a981ee3f6709",
@@ -25,7 +25,7 @@
       "progress": 98,
       "manualRagStatus": "amber",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-09T15:17:56.752Z",
+      "azureLastUpdated": "2026-12-09T15:26:21.875Z",
       "currentIterationName": "Iteration 26",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -7938,7 +7938,7 @@
       "progress": 6,
       "manualRagStatus": "auto",
       "executiveSummary": "Não teve atualizações no período.",
-      "azureLastUpdated": "2026-12-09T15:17:57.042Z",
+      "azureLastUpdated": "2026-12-09T15:26:22.419Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8238,7 +8238,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:57.355Z",
+      "azureLastUpdated": "2026-12-09T15:26:23.003Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8631,7 +8631,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:57.692Z",
+      "azureLastUpdated": "2026-12-09T15:26:23.545Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -8975,7 +8975,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:58.802Z",
+      "azureLastUpdated": "2026-12-09T15:26:26.142Z",
       "currentIterationName": null,
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9097,7 +9097,7 @@
       "progress": 54,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 4.",
-      "azureLastUpdated": "2026-12-09T15:17:59.136Z",
+      "azureLastUpdated": "2026-12-09T15:26:26.788Z",
       "currentIterationName": "Iteration 4",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -9927,8 +9927,8 @@
       },
       "progress": 100,
       "manualRagStatus": "auto",
-      "executiveSummary": "Em andamento. O prompt de entrada e atualização da demanda (compromissos de coleta, entrega e devolução) recebeu ajustes para a Komatsu, mas apresentou falhas. Vitor refaz os testes de todos os clientes para repassar ao Silvio.",
-      "azureLastUpdated": "2026-12-09T15:18:00.111Z",
+      "executiveSummary": "Em andamento. O prompt de entrada e atualização da demanda (compromissos de coleta, entrega e devolução)recebeu ajustes para a Komatsu, mas apresentou falhas. Vitorrefaz os testes de todos os clientes para repassar ao Silvio.",
+      "azureLastUpdated": "2026-12-09T15:26:28.698Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -11424,8 +11424,8 @@
       },
       "progress": 43,
       "manualRagStatus": "auto",
-      "executiveSummary": "Melhorias e correções alinhadas entre Luis e Silvio em 07/12, com tasks atualizadas. Silvio já realizou a implementação, restando atualizar o esforço de desenvolvimento e aguardar a liberação para seguir.",
-      "azureLastUpdated": "2026-12-09T15:18:01.310Z",
+      "executiveSummary": "Melhorias e correções alinhadas entre Luis e Silvio em 07/12, com tasks atualizadas. Silvio já realizou a implementação,restando atualizar o esforço de desenvolvimento e aguardar a liberação para seguir.",
+      "azureLastUpdated": "2026-12-09T15:26:30.396Z",
       "currentIterationName": "Iteration 01",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -12347,7 +12347,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto segue em operação assistida.",
-      "azureLastUpdated": "2026-12-09T15:18:02.005Z",
+      "azureLastUpdated": "2026-12-09T15:26:31.361Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -12720,10 +12720,10 @@
         "start": "2026-10-06",
         "end": null
       },
-      "progress": 65,
+      "progress": 60,
       "manualRagStatus": "auto",
       "executiveSummary": "Cerca eletrônica e cadastro na Mirassol Geral foram restabelecidos. Pacote JSON do login foi adaptado para testes. Suporte atende chamados pontuais; melhoria na captura de viagens aguarda outros 3 projetos.",
-      "azureLastUpdated": "2026-12-09T15:18:02.920Z",
+      "azureLastUpdated": "2026-12-09T15:26:32.478Z",
       "currentIterationName": null,
       "ragStatus": "red",
       "varianceDays": 6,
@@ -12731,183 +12731,81 @@
       "hasManualPlannedDates": true,
       "activities": [
         {
-          "id": "8583",
-          "azureId": 8583,
-          "title": "Versão 57",
-          "fullTitle": "#8583 Versão 57",
-          "rawTitle": "Versão 57",
-          "type": "User Story",
-          "state": "New",
-          "assignedTo": "Mike Andrade",
-          "eapPhase": "Desenvolvimento",
-          "month": "NOV / 26",
-          "startDate": "2026-11-29",
-          "targetDate": "2026-12-01",
-          "dateStr": "01/12/2026",
-          "ilcHours": 164,
-          "ilcHoursTotal": 164,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 8159,
-              "title": "Biometria facial no app — cadastro da facial e verificação no início da viagem (contrato v3, mock de QA)",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 72,
-              "completedWork": 72,
-              "startDate": "2026-11-29",
-              "targetDate": "2026-11-30"
-            },
-            {
-              "id": 8175,
-              "title": "Checkpoint aleatório na viagem com detector de parada segura (RN-09, contrato v3, mock de QA)",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 48,
-              "completedWork": 48,
-              "startDate": "2026-11-30",
-              "targetDate": "2026-11-30"
-            },
-            {
-              "id": 8176,
-              "title": "Início de viagem sem internet com selfie guardada no aparelho — parte local (RN-13, RN-14, TTL de 72 h)",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 44,
-              "completedWork": 44,
-              "startDate": "2026-11-30",
-              "targetDate": "2026-12-01"
-            }
-          ]
-        },
-        {
-          "id": "8582",
-          "azureId": 8582,
-          "title": "Versão 56",
-          "fullTitle": "#8582 Versão 56",
-          "rawTitle": "Versão 56",
-          "type": "User Story",
-          "state": "New",
-          "assignedTo": "Mike Andrade",
-          "eapPhase": "Desenvolvimento",
-          "month": "DEZ / 26",
-          "startDate": "2026-12-02",
-          "targetDate": "2026-12-08",
-          "dateStr": "08/12/2026",
-          "ilcHours": 20,
-          "ilcHoursTotal": 24,
-          "clientHours": 0,
-          "status": "planned",
-          "isDelayed": false,
-          "isTightMargin": true,
-          "linkedTasks": [
-            {
-              "id": 8216,
-              "title": "[FE] Configuração de fotos por evento — ler os dois retornos e preservar no armazenamento local",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 4,
-              "completedWork": 4,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-08"
-            },
-            {
-              "id": 8217,
-              "title": "[FE] Configuração de fotos por evento — aplicar altura, largura e qualidade na imagem capturada",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 6,
-              "completedWork": 6,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-08"
-            },
-            {
-              "id": 8218,
-              "title": "[FE] Homologar configuração de fotos em QA — ponto, trânsito, offline e retrocompatibilidade",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 4,
-              "completedWork": 0,
-              "startDate": null,
-              "targetDate": null
-            },
-            {
-              "id": 8257,
-              "title": "[FE] Fotos do evento fora do estado salvo — guardar arquivo, não base64 (fotos grandes derrubam a sessão no Android)",
-              "type": "Task",
-              "state": "QA",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 10,
-              "completedWork": 10,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-08"
-            }
-          ]
-        },
-        {
-          "id": "8215",
-          "azureId": 8215,
-          "title": "Configuração de resolução e qualidade das fotos por evento no Smart Tracking",
-          "fullTitle": "#8215 Configuração de resolução e qualidade das fotos por evento no Smart Tracking",
-          "rawTitle": "Configuração de resolução e qualidade das fotos por evento no Smart Tracking",
-          "type": "User Story",
-          "state": "Active",
-          "assignedTo": "Mike Andrade",
-          "eapPhase": "Homologação",
-          "month": "DEZ / 26",
-          "startDate": "2026-12-02",
-          "targetDate": "2026-12-02",
-          "dateStr": "02/12/2026",
-          "ilcHours": 0,
-          "ilcHoursTotal": 4,
-          "clientHours": 0,
-          "status": "in-progress",
-          "isDelayed": true,
-          "isTightMargin": false,
-          "linkedTasks": [
-            {
-              "id": 8219,
-              "title": "[BE] Configuração de fotos por evento — criar colunas e publicar os retornos de operações em QA",
-              "type": "Task",
-              "state": "Closed",
-              "assignedTo": "Silvio Torres",
-              "originalEstimate": 4,
-              "completedWork": 0,
-              "startDate": "2026-12-02",
-              "targetDate": "2026-12-02"
-            }
-          ]
-        },
-        {
           "id": "7775",
           "azureId": 7775,
           "title": "Versão 55",
           "fullTitle": "#7775 Versão 55",
           "rawTitle": "Versão 55",
           "type": "User Story",
-          "state": "New",
-          "assignedTo": null,
+          "state": "Active",
+          "assignedTo": "Mike Andrade",
           "eapPhase": "Desenvolvimento",
           "month": "NOV / 26",
-          "startDate": "2026-11-19",
+          "startDate": "2026-11-04",
           "targetDate": "2026-12-01",
           "dateStr": "01/12/2026",
-          "ilcHours": 99,
-          "ilcHoursTotal": 99,
+          "ilcHours": 219,
+          "ilcHoursTotal": 115,
           "clientHours": 0,
-          "status": "planned",
+          "status": "in-progress",
           "isDelayed": true,
           "isTightMargin": false,
           "linkedTasks": [
+            {
+              "id": 6930,
+              "title": "[FE] Rastreio do iPhone em segundo plano: investigar a perda de deslocamento com o aplicativo suspenso",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 0,
+              "completedWork": 64,
+              "startDate": null,
+              "targetDate": null
+            },
+            {
+              "id": 7118,
+              "title": "[FE] Medir a janela de partida a frio do plugin de geolocalização — origem comum da ANR do TSConfig e das falhas de foreground service",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 16,
+              "completedWork": 16,
+              "startDate": "2026-11-04",
+              "targetDate": "2026-11-05"
+            },
+            {
+              "id": 7124,
+              "title": "[FE] Write-ahead do evento de fim de operação — fechar a janela de perda declarada na ST-7122",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 0,
+              "completedWork": 4,
+              "startDate": null,
+              "targetDate": null
+            },
+            {
+              "id": 7125,
+              "title": "[FE] ComprovanteDeEntrega é inalcançável por ORDEM DE CHAVE no navigationMap, não por configuração — e ela não transmite",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 0,
+              "completedWork": 12,
+              "startDate": null,
+              "targetDate": null
+            },
+            {
+              "id": 7175,
+              "title": "[FE] Android: o pedido de permissão do plugin abre POR CIMA da nossa overlay de bloqueio",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 0,
+              "completedWork": 24,
+              "startDate": null,
+              "targetDate": null
+            },
             {
               "id": 7855,
               "title": "[FE] Enviar identificador e sinais antifraude do aparelho no cadastro",
@@ -12966,6 +12864,218 @@
           ]
         },
         {
+          "id": "8582",
+          "azureId": 8582,
+          "title": "Versão 56",
+          "fullTitle": "#8582 Versão 56",
+          "rawTitle": "Versão 56",
+          "type": "User Story",
+          "state": "Removed",
+          "assignedTo": "Mike Andrade",
+          "eapPhase": "Desenvolvimento",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-02",
+          "targetDate": "2026-12-08",
+          "dateStr": "08/12/2026",
+          "ilcHours": 20,
+          "ilcHoursTotal": 28,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": false,
+          "isTightMargin": true,
+          "linkedTasks": [
+            {
+              "id": 8216,
+              "title": "[FE] Configuração de fotos por evento — ler os dois retornos e preservar no armazenamento local",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8217,
+              "title": "[FE] Configuração de fotos por evento — aplicar altura, largura e qualidade na imagem capturada",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 6,
+              "completedWork": 6,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8218,
+              "title": "[FE] Homologar configuração de fotos em QA — ponto, trânsito, offline e retrocompatibilidade",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": null,
+              "targetDate": null
+            },
+            {
+              "id": 8219,
+              "title": "[BE] Configuração de fotos por evento — criar colunas e publicar os retornos de operações em QA",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8257,
+              "title": "[FE] Fotos do evento fora do estado salvo — guardar arquivo, não base64 (fotos grandes derrubam a sessão no Android)",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 10,
+              "completedWork": 10,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "id": "8215",
+          "azureId": 8215,
+          "title": "Versão 56",
+          "fullTitle": "#8215 Versão 56",
+          "rawTitle": "Versão 56",
+          "type": "User Story",
+          "state": "Active",
+          "assignedTo": "Mike Andrade",
+          "eapPhase": "Homologação",
+          "month": "DEZ / 26",
+          "startDate": "2026-12-02",
+          "targetDate": "2026-12-08",
+          "dateStr": "08/12/2026",
+          "ilcHours": 20,
+          "ilcHoursTotal": 28,
+          "clientHours": 0,
+          "status": "in-progress",
+          "isDelayed": false,
+          "isTightMargin": true,
+          "linkedTasks": [
+            {
+              "id": 8216,
+              "title": "[FE] Configuração de fotos por evento — ler os dois retornos e preservar no armazenamento local",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 4,
+              "completedWork": 4,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8217,
+              "title": "[FE] Configuração de fotos por evento — aplicar altura, largura e qualidade na imagem capturada",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 6,
+              "completedWork": 6,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            },
+            {
+              "id": 8218,
+              "title": "[FE] Homologar configuração de fotos em QA — ponto, trânsito, offline e retrocompatibilidade",
+              "type": "Task",
+              "state": "New",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": null,
+              "targetDate": null
+            },
+            {
+              "id": 8219,
+              "title": "[BE] Configuração de fotos por evento — criar colunas e publicar os retornos de operações em QA",
+              "type": "Task",
+              "state": "Closed",
+              "assignedTo": "Silvio Torres",
+              "originalEstimate": 4,
+              "completedWork": 0,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-02"
+            },
+            {
+              "id": 8257,
+              "title": "[FE] Fotos do evento fora do estado salvo — guardar arquivo, não base64 (fotos grandes derrubam a sessão no Android)",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 10,
+              "completedWork": 10,
+              "startDate": "2026-12-02",
+              "targetDate": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "id": "8583",
+          "azureId": 8583,
+          "title": "Versão 57",
+          "fullTitle": "#8583 Versão 57",
+          "rawTitle": "Versão 57",
+          "type": "User Story",
+          "state": "New",
+          "assignedTo": "Mike Andrade",
+          "eapPhase": "Desenvolvimento",
+          "month": "NOV / 26",
+          "startDate": "2026-11-29",
+          "targetDate": "2026-12-01",
+          "dateStr": "01/12/2026",
+          "ilcHours": 164,
+          "ilcHoursTotal": 164,
+          "clientHours": 0,
+          "status": "planned",
+          "isDelayed": true,
+          "isTightMargin": false,
+          "linkedTasks": [
+            {
+              "id": 8159,
+              "title": "Biometria facial no app — cadastro da facial e verificação no início da viagem (contrato v3, mock de QA)",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 72,
+              "completedWork": 72,
+              "startDate": "2026-11-29",
+              "targetDate": "2026-11-30"
+            },
+            {
+              "id": 8175,
+              "title": "Checkpoint aleatório na viagem com detector de parada segura (RN-09, contrato v3, mock de QA)",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 48,
+              "completedWork": 48,
+              "startDate": "2026-11-30",
+              "targetDate": "2026-11-30"
+            },
+            {
+              "id": 8176,
+              "title": "Início de viagem sem internet com selfie guardada no aparelho — parte local (RN-13, RN-14, TTL de 72 h)",
+              "type": "Task",
+              "state": "QA",
+              "assignedTo": "Mike Andrade",
+              "originalEstimate": 44,
+              "completedWork": 44,
+              "startDate": "2026-11-30",
+              "targetDate": "2026-12-01"
+            }
+          ]
+        },
+        {
           "id": "7119",
           "azureId": 7119,
           "title": "Versão 54",
@@ -12979,8 +13089,8 @@
           "startDate": "2026-10-05",
           "targetDate": "2026-12-01",
           "dateStr": "01/12/2026",
-          "ilcHours": 401,
-          "ilcHoursTotal": 173,
+          "ilcHours": 281,
+          "ilcHoursTotal": 157,
           "clientHours": 0,
           "status": "in-progress",
           "isDelayed": true,
@@ -12995,17 +13105,6 @@
               "originalEstimate": 0,
               "completedWork": 16,
               "startDate": null,
-              "targetDate": null
-            },
-            {
-              "id": 6930,
-              "title": "[FE] Rastreio do iPhone em segundo plano: investigar a perda de deslocamento com o aplicativo suspenso",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 0,
-              "completedWork": 64,
-              "startDate": "2026-10-07",
               "targetDate": null
             },
             {
@@ -13050,50 +13149,6 @@
               "originalEstimate": 0,
               "completedWork": 32,
               "startDate": null,
-              "targetDate": null
-            },
-            {
-              "id": 7118,
-              "title": "[FE] Medir a janela de partida a frio do plugin de geolocalização — origem comum da ANR do TSConfig e das falhas de foreground service",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 16,
-              "completedWork": 16,
-              "startDate": "2026-11-04",
-              "targetDate": "2026-11-05"
-            },
-            {
-              "id": 7124,
-              "title": "[FE] Write-ahead do evento de fim de operação — fechar a janela de perda declarada na ST-7122",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 0,
-              "completedWork": 4,
-              "startDate": null,
-              "targetDate": null
-            },
-            {
-              "id": 7125,
-              "title": "[FE] ComprovanteDeEntrega é inalcançável por ORDEM DE CHAVE no navigationMap, não por configuração — e ela não transmite",
-              "type": "Task",
-              "state": "New",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 0,
-              "completedWork": 12,
-              "startDate": null,
-              "targetDate": null
-            },
-            {
-              "id": 7175,
-              "title": "[FE] Android: o pedido de permissão do plugin abre POR CIMA da nossa overlay de bloqueio",
-              "type": "Task",
-              "state": "Active",
-              "assignedTo": "Mike Andrade",
-              "originalEstimate": 0,
-              "completedWork": 24,
-              "startDate": "2026-10-08",
               "targetDate": null
             },
             {
@@ -14165,14 +14220,14 @@
       "hours": {
         "agreed": 720,
         "agreedHours": 720,
-        "planned": 884,
-        "executed": 1104,
+        "planned": 912,
+        "executed": 1124,
         "clientPlanned": 0,
         "clientExecuted": 0,
-        "ilcPlanned": 884,
-        "ilcExecuted": 1104,
-        "totalPlanned": 884,
-        "totalExecuted": 1104,
+        "ilcPlanned": 912,
+        "ilcExecuted": 1124,
+        "totalPlanned": 912,
+        "totalExecuted": 1124,
         "distribution": [
           {
             "phase": "Planejamento",
@@ -14185,7 +14240,7 @@
           },
           {
             "phase": "Desenvolvimento",
-            "planned": 880,
+            "planned": 884,
             "executed": 1104,
             "percentage": 125,
             "completed": false,
@@ -14194,9 +14249,9 @@
           },
           {
             "phase": "Homologação",
-            "planned": 4,
-            "executed": 0,
-            "percentage": 0,
+            "planned": 28,
+            "executed": 20,
+            "percentage": 71,
             "completed": false,
             "deliverablesTotal": 1,
             "deliverablesCompleted": 0
@@ -14224,7 +14279,7 @@
       "azureOriginal": {
         "ilcPlanned": 504,
         "ilcExecuted": 1104,
-        "progress": 65,
+        "progress": 60,
         "agreedDates": {
           "start": "2025-11-11",
           "end": "2026-12-08"
@@ -14310,8 +14365,8 @@
       },
       "progress": 93,
       "manualRagStatus": "auto",
-      "executiveSummary": "Não teve atualizações no período.",
-      "azureLastUpdated": "2026-12-09T15:18:03.461Z",
+      "executiveSummary": "Não teve atualizações no período",
+      "azureLastUpdated": "2026-12-09T15:26:33.042Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -15473,8 +15528,8 @@
       },
       "progress": 83,
       "manualRagStatus": "auto",
-      "executiveSummary": "Apresentação à John Deere em 07/12 foi bem-sucedida, aproximando o módulo de 100%. Frontend e backend estão finalizados, restando corrigir erros pontuais junto ao Silvio e iniciar treinamentos e operação assistida.",
-      "azureLastUpdated": "2026-12-09T15:18:11.042Z",
+      "executiveSummary": "Apresentação à John Deere em 07/12 foi bem-sucedida, aproximando o módulo de 100%. Frontend e backend estão finalizados,restando corrigir erros pontuais junto ao Silvio e iniciar treinamentos e operação assistida.",
+      "azureLastUpdated": "2026-12-09T15:26:43.296Z",
       "currentIterationName": "Iteration 1",
       "ragStatus": "amber",
       "varianceDays": 1,
@@ -16434,7 +16489,7 @@
       "progress": 82,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-09T15:18:12.814Z",
+      "azureLastUpdated": "2026-12-09T15:26:45.383Z",
       "currentIterationName": "SPRINT 7a",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -22538,7 +22593,7 @@
       "progress": 91,
       "manualRagStatus": "auto",
       "executiveSummary": ".",
-      "azureLastUpdated": "2026-12-09T15:18:15.333Z",
+      "azureLastUpdated": "2026-12-09T15:26:49.253Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "ragStatus": "amber",
       "varianceDays": 0,
@@ -24800,7 +24855,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:15.970Z",
+      "azureLastUpdated": "2026-12-09T15:26:50.325Z",
       "currentIterationName": null,
       "ragStatus": "green",
       "varianceDays": 0,
@@ -25661,7 +25716,7 @@
       "progress": 87,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto integrado ao Azure DevOps. Iteração atual: Iteration 20.",
-      "azureLastUpdated": "2026-12-09T15:18:16.939Z",
+      "azureLastUpdated": "2026-12-09T15:26:51.506Z",
       "currentIterationName": "Iteration 20",
       "ragStatus": "red",
       "varianceDays": 256,
@@ -30521,7 +30576,7 @@
       "progress": 79,
       "manualRagStatus": "auto",
       "executiveSummary": "Telas de Rock (8171) e Pedidos já estão em QA com o Design System. A versão desktop de Gestão Embarcada (8249) foi finalizada, e a versão mobile (4442) está em andamento, aguardando retorno do ambiente de QA para testes.",
-      "azureLastUpdated": "2026-12-09T15:18:17.251Z",
+      "azureLastUpdated": "2026-12-09T15:26:52.125Z",
       "currentIterationName": "Sprint 6",
       "ragStatus": "green",
       "varianceDays": 0,
@@ -30926,8 +30981,8 @@
       },
       "progress": 74,
       "manualRagStatus": "auto",
-      "executiveSummary": "O App Integrator não teve atualizações até 04/12, com previsão de retomada na semana seguinte\n. Em Gestão de Demandas, o app ainda buscava dados da V1, aguardando adaptação de endpoints por Silvio para atualizar com a V2",
-      "azureLastUpdated": "2026-12-09T15:18:14.536Z",
+      "executiveSummary": "O App Integrator não teve atualizações até 04/12, com previsão de retomada na semana seguinte . Em Gestão de Demandas, o app ainda buscava dados da V1, aguardando adaptação de endpoints por Silvio para atualizar com a V2.",
+      "azureLastUpdated": "2026-12-09T15:26:47.871Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -31688,7 +31743,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Não teve atualizações no período.",
-      "azureLastUpdated": "2026-12-09T15:17:59.714Z",
+      "azureLastUpdated": "2026-12-09T15:26:27.884Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -32795,7 +32850,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Pendente atualização do projeto no Azure",
-      "azureLastUpdated": "2026-12-09T15:18:04.118Z",
+      "azureLastUpdated": "2026-12-09T15:26:34.103Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -33362,8 +33417,8 @@
       },
       "progress": 6,
       "manualRagStatus": "auto",
-      "executiveSummary": "Entre 03/12 e 08/12, o projeto não teve avanços de documentação ou desenvolvimento porque permaneceu congelado por solicitação do cliente/solicitante, conforme registrado nas atas desde 27/11.",
-      "azureLastUpdated": "2026-12-09T15:17:57.895Z",
+      "executiveSummary": "Entre 03/12 e 08/12, o projeto não teve avanços de documentação ou desenvolvimento porque\npermaneceu congelado por solicitação do cliente/solicitante, conforme registrado nas atas desde 27/11.",
+      "azureLastUpdated": "2026-12-09T15:26:24.011Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -33509,8 +33564,8 @@
       },
       "progress": 77,
       "manualRagStatus": "auto",
-      "executiveSummary": "BI da Bug entregue e online para validação da operação. Migração para visuais HTML e estimativas de uso do Fabric estão em finalização, com apresentação na sexta. Passagem de demandas antes das férias segue em curso.",
-      "azureLastUpdated": "2026-12-09T15:17:58.502Z",
+      "executiveSummary": "BI da Bug entregue e online para validação da operação. Migração para visuais HTML e estimativas de uso do Fabric estão em finalização, com apresentação na sexta. Passagem de demandas antes das férias segue em\ncurso.",
+      "azureLastUpdated": "2026-12-09T15:26:25.386Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -33871,8 +33926,8 @@
       },
       "progress": 64,
       "manualRagStatus": "auto",
-      "executiveSummary": "Atua na restauração do servidor de homologação, ajuste no relatório 0054 (8375) e validação do DR. Tarefas do Zammad (8181) e DNS (8179) seguem em espera; chegada de fornecedores (0054) foi corrigida.",
-      "azureLastUpdated": "2026-12-09T15:18:13.561Z",
+      "executiveSummary": "Atua na restauração do servidor de homologação, ajuste no relatório 0054 (8375) e validação do DR. Tarefas do\nZammad (8181) e DNS (8179) seguem em espera; chegada de fornecedores (0054) foi corrigida.",
+      "azureLastUpdated": "2026-12-09T15:26:46.751Z",
       "currentIterationName": "Dezembro",
       "activities": [
         {
@@ -35217,7 +35272,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:55.398Z",
+      "azureLastUpdated": "2026-12-09T15:26:20.039Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -35352,7 +35407,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:58.128Z",
+      "azureLastUpdated": "2026-12-09T15:26:24.784Z",
       "currentIterationName": null,
       "activities": [],
       "priority": "P2",
@@ -35487,7 +35542,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:17:59.366Z",
+      "azureLastUpdated": "2026-12-09T15:26:27.261Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -35667,7 +35722,7 @@
       "progress": 71,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:00.386Z",
+      "azureLastUpdated": "2026-12-09T15:26:29.285Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -36178,7 +36233,7 @@
       "progress": 79,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:00.780Z",
+      "azureLastUpdated": "2026-12-09T15:26:29.925Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -37087,7 +37142,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:01.676Z",
+      "azureLastUpdated": "2026-12-09T15:26:30.933Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -37820,7 +37875,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 01.",
-      "azureLastUpdated": "2026-12-09T15:18:02.355Z",
+      "azureLastUpdated": "2026-12-09T15:26:31.842Z",
       "currentIterationName": "SPRINT 01",
       "activities": [],
       "priority": "P2",
@@ -37955,7 +38010,7 @@
       "progress": 72,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT 7a..",
-      "azureLastUpdated": "2026-12-09T15:18:03.792Z",
+      "azureLastUpdated": "2026-12-09T15:26:33.536Z",
       "currentIterationName": "SPRINT 7a.",
       "activities": [
         {
@@ -38699,7 +38754,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:04.401Z",
+      "azureLastUpdated": "2026-12-09T15:26:34.510Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -38924,8 +38979,8 @@
       },
       "progress": 83,
       "manualRagStatus": "auto",
-      "executiveSummary": "Validações de IA/Photoshop e edição manual (Azure) já operam. Modal, Wiki e board foram atualizados, e Mike faz testes finais de resolução e envio no app. Falta definir ocorrências por API para fechar a V0 e validar produção.",
-      "azureLastUpdated": "2026-12-09T15:18:04.834Z",
+      "executiveSummary": "Validações de IA/Photoshop e edição manual(Azure)já operam. Modal, Wiki e board foram atualizados, e Mike faz testes finais de resolução e envio no app. Falta definir ocorrências por API para fechar a V0 e validar produção.",
+      "azureLastUpdated": "2026-12-09T15:26:35.142Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -39549,7 +39604,7 @@
       "progress": 2,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:05.774Z",
+      "azureLastUpdated": "2026-12-09T15:26:36.335Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -40327,7 +40382,7 @@
       "progress": 65,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:06.494Z",
+      "azureLastUpdated": "2026-12-09T15:26:37.033Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -41263,7 +41318,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-09T15:18:07.637Z",
+      "azureLastUpdated": "2026-12-09T15:26:38.366Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -50021,7 +50076,7 @@
       "progress": 93,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 8 - Ajustes pós entrega.",
-      "azureLastUpdated": "2026-12-09T15:18:08.401Z",
+      "azureLastUpdated": "2026-12-09T15:26:39.332Z",
       "currentIterationName": "Sprint 8 - Ajustes pós entrega",
       "activities": [
         {
@@ -52935,7 +52990,7 @@
       "progress": 29,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 4a..",
-      "azureLastUpdated": "2026-12-09T15:18:08.827Z",
+      "azureLastUpdated": "2026-12-09T15:26:39.832Z",
       "currentIterationName": "Sprint 4a.",
       "activities": [
         {
@@ -53231,7 +53286,7 @@
       "progress": 0,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:09.072Z",
+      "azureLastUpdated": "2026-12-09T15:26:40.262Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -53480,7 +53535,7 @@
       "progress": 100,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:09.399Z",
+      "azureLastUpdated": "2026-12-09T15:26:40.872Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -54500,7 +54555,7 @@
       "progress": 97,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Iteration 1.",
-      "azureLastUpdated": "2026-12-09T15:18:09.899Z",
+      "azureLastUpdated": "2026-12-09T15:26:41.465Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
@@ -55952,8 +56007,8 @@
       },
       "progress": 59,
       "manualRagStatus": "auto",
-      "executiveSummary": "Parado aguardando API da Latini. O ID de assinatura enviado divergiu do liberado na conta, aguardando retorno por e-mail. Fluxo offline (selfie sem prova de vida) já foi definido, mas SDK e fluxo híbrido seguem bloqueados.",
-      "azureLastUpdated": "2026-12-09T15:18:10.190Z",
+      "executiveSummary": "Parado aguardando API da Latini. O ID de assinatura enviado divergiu do liberado na conta, aguardando retorno por e-mail. Fluxo offline (selfie sem prova de vida)já foi definido, mas SDK e fluxo híbrido seguem bloqueados.",
+      "azureLastUpdated": "2026-12-09T15:26:41.937Z",
       "currentIterationName": "Iteration 2",
       "activities": [
         {
@@ -56572,7 +56627,7 @@
       "progress": 96,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:11.417Z",
+      "azureLastUpdated": "2026-12-09T15:26:43.838Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -57572,7 +57627,7 @@
       "progress": 80,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Em andamento.",
-      "azureLastUpdated": "2026-12-09T15:18:13.160Z",
+      "azureLastUpdated": "2026-12-09T15:26:46.098Z",
       "currentIterationName": null,
       "activities": [
         {
@@ -58409,7 +58464,7 @@
       "progress": 88,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: SPRINT JUL - 2022 - 1 QUINZENA.",
-      "azureLastUpdated": "2026-12-09T15:18:14.143Z",
+      "azureLastUpdated": "2026-12-09T15:26:47.323Z",
       "currentIterationName": "SPRINT JUL - 2022 - 1 QUINZENA",
       "activities": [
         {
@@ -60683,7 +60738,7 @@
       "progress": 23,
       "manualRagStatus": "auto",
       "executiveSummary": "Projeto sincronizado com o Azure DevOps. Iteração: Sprint 5.",
-      "azureLastUpdated": "2026-12-09T15:18:15.607Z",
+      "azureLastUpdated": "2026-12-09T15:26:49.690Z",
       "currentIterationName": "Sprint 5",
       "activities": [
         {
@@ -61143,8 +61198,8 @@
       },
       "progress": 71,
       "manualRagStatus": "auto",
-      "executiveSummary": "A V2 assumiu como principal e já tem as bandeiras de etapas (no prazo, próximo do vencimento e vencido) implementadas\n. Silvio atua nos compromissos e acompanhamento por pedido, e Vitor retesta o prompt de entrada após falhas.",
-      "azureLastUpdated": "2026-12-09T15:18:10.509Z",
+      "executiveSummary": "A V2 assumiu como principal e já tem as bandeiras de etapas (no prazo, próximo do vencimento evencido) implementadas . Silvio atua nos compromissos e acompanhamento por pedido, e Vitorretesta o prompt de entrada após falhas.",
+      "azureLastUpdated": "2026-12-09T15:26:42.416Z",
       "currentIterationName": "Iteration 5",
       "activities": [
         {
@@ -61984,7 +62039,7 @@
       "progress": 68,
       "manualRagStatus": "auto",
       "executiveSummary": "A V0 está finalizada e aprovada nos testes. Os ajustes de push, coluna de status no portal e campos de cadastro/carroceria no app foram concluídos. Falta apresentar e validar com Marrath para subir em produção.",
-      "azureLastUpdated": "2026-12-09T15:18:14.892Z",
+      "azureLastUpdated": "2026-12-09T15:26:48.516Z",
       "currentIterationName": "Iteration 1",
       "activities": [
         {
