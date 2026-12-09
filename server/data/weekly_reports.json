@@ -6,7 +6,7 @@
     "title": "Semana 50 / 2026",
     "period": "03/12/2026 a 09/12/2026",
     "meetingDate": "2026-12-09",
-    "executiveSummary": "No período de 03/12 a 08/12, entregamos o BI de entregas da Boge online para validação da operação, apresentamos o Frete Expresso 2.0 à John Deere (front e back finalizados, correções pontuais em curso) e concluímos a V0 da Oferta de Cargas, pronta para aprovação. A Prevenção de Fraudes  Documentais já valida imagens manipuladas via IA, com versão inicial prevista até quinta-feira; a Biometria Facial segue aguardando liberação da\nLatini. Avançamos no Design System e nos dashboards HTML (migração ao Fabric), cancelamos o Figma e iniciamos a transição de atividades pré-férias.",
+    "executiveSummary": "No período de 03/12 a 08/12, entregamos o BI de entregas da Boge online para validação da operação, apresentamos o Frete Expresso 2.0 à John Deere (front e back finalizados, correções pontuais em curso) e concluímos a V0 da Oferta de Cargas, pronta para aprovação. A Prevenção de Fraudes  Documentais já valida imagens manipuladas via IA, com versão inicial prevista até quinta-feira; a Biometria Facial segue aguardando liberação da Latini. Avançamos no Design System e nos dashboards HTML (migração ao Fabric), cancelamos o Figma e iniciamos a transição de atividades pré-férias.",
     "statusPulse": {
       "totalActive": 11,
       "onTrack": 9,
